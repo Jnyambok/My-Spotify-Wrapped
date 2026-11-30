@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: stg_spotify__music_plays
+    description: One row per music play from the Spotify export, typed, with UTC converted to Nairobi time.
+    columns:
+      - name: play_id
+        description: Surrogate key, an md5 hash of end time, artist, track and ms played.
+        data_tests:
+          - unique
+          - not_null
+      - name: ended_at_utc
+        description: When the play ended, in UTC, to the minute.
+        data_tests:
+          - not_null
+      - name: ended_at_local
+        description: When the play ended, in Nairobi time.
+      - name: played_date_local
+        description: The Nairobi calendar date of the play.
+      - name: artist_name
+        data_tests:
+          - not_null
+      - name: track_name
+        data_tests:
+          - not_null
+      - name: ms_played
+        description: Milliseconds actually listened.
+        data_tests:
+          - not_null
+      - name: is_skip
+        description: True if the play stopped within 30 seconds (including 0 ms plays).
+        data_tests:
+          - not_null
