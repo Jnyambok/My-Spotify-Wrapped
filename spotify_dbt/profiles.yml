@@ -1,0 +1,22 @@
+# How dbt connects to BigQuery.
+#
+# No secrets live here, so this file is safe to commit:
+#   - method: oauth uses your saved Google login (the same one the loader uses)
+#   - the project ID comes from .env via env_var(), so Python and dbt share one setting
+#
+# dbt looks for profiles.yml in the folder you run it from first,
+# so run dbt commands from inside spotify_dbt/.
+
+spotify_dbt:           # must match `profile:` in dbt_project.yml
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID') }}"  # no default on purpose: fail loudly if missing
+      dataset: spotify # where dbt builds its models (separate from spotify_raw)
+      location: US     # must match spotify_raw, and strava for the Phase 2 join
+      threads: 4
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      priority: interactive

@@ -1,0 +1,30 @@
+name: 'spotify_dbt'
+version: '1.0.0'
+
+# Which profile in profiles.yml to use
+profile: 'spotify_dbt'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Staging and intermediate are views: cheap, always fresh, and views never
+# expire in the sandbox. Marts are tables because the dashboard reads them.
+models:
+  spotify_dbt:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+
+vars:
+  timezone: Africa/Nairobi   # Spotify timestamps are UTC; staging converts with this
