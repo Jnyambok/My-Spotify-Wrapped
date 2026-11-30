@@ -31,3 +31,56 @@ models:
         description: True if the play stopped within 30 seconds (including 0 ms plays).
         data_tests:
           - not_null
+
+  - name: stg_spotify__podcast_plays
+    description: One row per podcast play, typed, with UTC converted to Nairobi time.
+    columns:
+      - name: play_id
+        description: Surrogate key, an md5 hash of end time, podcast, episode and ms played.
+        data_tests:
+          - unique
+          - not_null
+      - name: ended_at_utc
+        data_tests:
+          - not_null
+      - name: ms_played
+        data_tests:
+          - not_null
+
+  - name: stg_spotify__library_tracks
+    description: One row per liked song.
+    columns:
+      - name: track_uri
+        description: Spotify's track URI, the natural key.
+        data_tests:
+          - unique
+          - not_null
+      - name: track_id
+        description: The ID part of the URI, used to join to Wrapped's top tracks.
+      - name: track_name
+        data_tests:
+          - not_null
+      - name: artist_name
+        data_tests:
+          - not_null
+
+  - name: stg_spotify__playlist_tracks
+    description: One row per track per playlist. Not unique by design, because Spotify allows duplicate playlist names and repeated songs.
+    columns:
+      - name: playlist_name
+        data_tests:
+          - not_null
+      - name: added_date
+        description: The date the track was added to the playlist.
+      - name: track_uri
+        data_tests:
+          - not_null
+
+  - name: stg_spotify__wrapped_2025
+    description: Spotify's own 2025 Wrapped (calendar 2025), one row per section, with the payload as JSON.
+    columns:
+      - name: section
+        description: The Wrapped section name, e.g. yearlyMetrics or topTracks.
+        data_tests:
+          - unique
+          - not_null

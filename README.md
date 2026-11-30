@@ -98,11 +98,11 @@ My-Spotify-Wrapped/
 ### Phase 1: my own dashboard
 - [x] Request the account data and extended streaming history exports
 - [x] Profile the export and plan the build
-- [ ] Set up the repo, venv and BigQuery dataset
-- [ ] Load the streaming, podcast, library, playlist and Wrapped files to BigQuery
-- [ ] dbt staging models (UTC → Nairobi, cleaned names, skip flag) with tests
+- [x] Set up the repo, venv and BigQuery dataset
+- [x] Load the streaming, podcast, library, playlist and Wrapped files to BigQuery
+- [x] dbt staging models (UTC → Nairobi, cleaned names, skip flag) with 19 tests
 - [ ] Intermediate and mart models (top tracks and artists, activity, skips, obsessions, monthly)
-- [ ] Reconciliation test against Spotify's own Wrapped total
+- [ ] Wrapped 2025 comparison: Spotify's 2025 figures next to my last 12 months
 - [ ] Export to `docs/data.json`
 - [ ] Build the dashboard (design above, cursor glow)
 - [ ] Publish on GitHub Pages
@@ -119,7 +119,22 @@ My-Spotify-Wrapped/
 
 ### Later
 - [ ] Switch to the extended streaming history when it arrives
+- [ ] Reconciliation test against Spotify's Wrapped 2025 total (needs the extended history: the account export starts on 24 Nov 2025, so it barely overlaps calendar 2025)
 
 ## Key Attributes
 
-*Filled in as the build goes: the decisions worth explaining in an interview.*
+*The decisions worth explaining in an interview, added as the build goes.*
+
+### Loading
+- **Allowlist, not blocklist.** The loader opens only the files it names. Searches, messages, inferences and payments are never read, even if Spotify adds new files to the export.
+- **Reads straight from the zip.** Nothing is unzipped to disk.
+- **Raw layer is all STRING.** Every load replaces the table (`WRITE_TRUNCATE`), so it's idempotent. Typing happens in dbt, where it's tested.
+- **Same BigQuery location as the Strava data (US).** BigQuery can only join tables in the same location, and Phase 2 joins plays to runs.
+
+### Staging
+- **One to one with the source.** 23,844 raw plays in, 23,844 out. No filters, joins or aggregation; the 571 plays with 0 ms are kept and flagged.
+- **A surrogate key where the export has none.** `play_id` is an md5 hash of end time, artist, track and ms played. The raw data was checked for duplicates first, and a `unique` test keeps that true.
+- **Not every table gets a unique key.** Playlists can share names and hold the same song twice, so `stg_spotify__playlist_tracks` is documented as non-unique instead of being forced into a fake key.
+- **Time zones done at the date, not after.** `date(ended_at_utc, 'Africa/Nairobi')` converts before taking the date, so a song finishing at 21:19 UTC on 30 Oct counts as 31 Oct in Nairobi.
+- **One definition of a skip.** `is_skip` (under 30 seconds, the same point at which Spotify counts a stream) is set once in staging and reused everywhere.
+- **Semi-structured data stays JSON.** The Wrapped sections all have different shapes, so staging parses them to BigQuery's JSON type, and later models extract only the fields they need.
