@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: int_track_weekly_plays
+    description: One row per track per Monday-starting week in which it was played. Uniqueness of (artist, track, week) is checked by a singular test.
+    columns:
+      - name: week_start
+        data_tests:
+          - not_null
