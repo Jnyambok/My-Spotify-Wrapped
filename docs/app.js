@@ -1,8 +1,12 @@
-// My Listening Year: renders docs/data.json (written by export/export_data.py).
+// My listening year: renders docs/data.json (written by export/export_data.py).
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]; // weekday_number 1..7
-const ACCENT = "#16a34a";
-const ACCENT_SOFT = "#e3ebe6";
+const WEEKDAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const ACCENT = "#15803d";
+const NEUTRAL_BAR = "#e7e7e9";
+const GRID = "rgba(23, 23, 23, 0.06)";
+const MUTED = "#737373";
+const MONO = "'Geist Mono', ui-monospace, monospace";
 const nf = new Intl.NumberFormat("en-GB");
 
 // ---------- helpers ----------
@@ -17,42 +21,24 @@ function el(tag, attrs = {}, ...children) {
     else node.setAttribute(k, v);
   }
   for (const child of children) {
+    if (child == null) continue;
     node.append(child instanceof Node ? child : document.createTextNode(String(child)));
   }
   return node;
 }
 
-function hashString(s) {
-  let h = 0;
-  for (const ch of s) h = (h * 31 + ch.codePointAt(0)) >>> 0;
-  return h;
-}
-
-// No album art in the export, so each name gets a stable gradient + initials.
-function gradientFor(name) {
-  const h = hashString(name);
-  const hue = 95 + (h % 90); // greens through teals
-  const hue2 = (hue + 35 + (h % 40)) % 360;
-  return `linear-gradient(135deg, hsl(${hue} 62% 42%), hsl(${hue2} 58% 30%))`;
-}
-
 function initials(name) {
   const words = name.replace(/[^\p{L}\p{N}\s]/gu, " ").trim().split(/\s+/).filter(Boolean);
-  if (!words.length) return "♪";
+  if (!words.length) return "?";
   return (words[0][0] + (words[1] ? words[1][0] : "")).toUpperCase();
 }
 
-function tile(name, cls = "tile") {
-  return el("div", { class: cls, style: `background:${gradientFor(name)}` }, initials(name));
-}
-
-function fmtMinutes(min) {
-  if (min >= 60) {
-    const h = Math.floor(min / 60);
-    const m = Math.round(min % 60);
-    return `${h}h ${String(m).padStart(2, "0")}m`;
-  }
-  return `${Math.round(min)}m`;
+// One time format everywhere: 8h 01m, or 42m under an hour
+function fmtTime(min) {
+  const total = Math.round(min);
+  const h = Math.floor(total / 60);
+  const m = total % 60;
+  return h ? `${h}h ${String(m).padStart(2, "0")}m` : `${m}m`;
 }
 
 function fmtDate(iso, opts = { day: "numeric", month: "short", year: "numeric" }) {
@@ -61,13 +47,23 @@ function fmtDate(iso, opts = { day: "numeric", month: "short", year: "numeric" }
 
 const pct = (x) => `${Math.round(x * 100)}%`;
 
-// ---------- cursor glow ----------
+// Record-side numbering, the page's signature: A1-A5, B1-B5, C1...
+function sideLabel(rank) {
+  const side = String.fromCharCode(65 + Math.floor((rank - 1) / 5));
+  return `${side}${((rank - 1) % 5) + 1}`;
+}
+
+function setPressed(group, button) {
+  group.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+}
+
+// ---------- cursor light ----------
 
 function setupGlow() {
   const glow = document.querySelector(".glow");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(pointer: fine)").matches;
-  if (!glow || reduce || !finePointer) return; // stays still on touch / reduced motion
+  if (!glow || reduce || !finePointer) return; // stays still on touch and reduced motion
   let frame = null;
   window.addEventListener("pointermove", (e) => {
     if (frame) return;
@@ -79,59 +75,63 @@ function setupGlow() {
   });
 }
 
-// ---------- sections ----------
+// ---------- hero ----------
 
 function renderHero(d) {
   const t = d.totals;
   const topArtist = d.top_artists[0];
-  const cover = $("hero-cover");
-  cover.style.background = gradientFor(topArtist.artist_name);
-  cover.textContent = initials(topArtist.artist_name);
+  const topTrack = d.top_tracks[0];
+  const shareOfTop = topArtist.minutes_played / (t.hours_played * 60);
+
+  $("period").textContent = `${fmtDate(t.window_start, { month: "short", year: "numeric" })} – ${fmtDate(t.window_end, { month: "short", year: "numeric" })}`;
 
   $("hero-lede").textContent =
-    `Every song I played between ${fmtDate(t.window_start)} and ${fmtDate(t.window_end)}, ` +
-    `pulled from my own Spotify data export and modelled with dbt. ` +
-    `${topArtist.artist_name} ran away with it.`;
+    `Every song I played from ${fmtDate(t.window_start)} to ${fmtDate(t.window_end)}, ` +
+    `taken from my own Spotify data export and modelled with dbt. ` +
+    `${topArtist.artist_name} took ${pct(shareOfTop)} of it.`;
 
-  const meta = $("hero-meta");
-  meta.replaceChildren(
-    el("span", {}, `${nf.format(Math.round(t.hours_played))} hours`),
-    el("span", {}, `${nf.format(t.plays)} plays`),
-    el("span", {}, `${nf.format(t.artists)} artists`),
-    el("span", {}, `${nf.format(t.tracks)} tracks`)
-  );
+  const stats = [
+    ["Listened", `${nf.format(Math.round(t.hours_played))} h`],
+    ["Plays", nf.format(t.plays)],
+    ["Artists", nf.format(t.artists)],
+    ["Days in a row", nf.format(t.longest_streak_days)],
+  ];
+  $("hero-stats").replaceChildren(...stats.map(([k, v]) => el("div", {}, el("dt", {}, k), el("dd", {}, v))));
 
-  $("hero-pills").replaceChildren(
-    el("span", { class: "pill solid" }, `${t.longest_streak_days}-day listening streak`),
-    el("span", { class: "pill" }, `${nf.format(t.full_plays)} full plays`)
-  );
+  $("sleeve-title").textContent = topTrack.track_name;
+  $("sleeve-artist").textContent = topTrack.artist_name;
+  $("label-plays").textContent = `${topTrack.full_plays} plays`;
+  $("record-caption").textContent = `Most played · ${fmtTime(topTrack.minutes_played)} of it`;
 }
 
+// ---------- top tracks ----------
+
 function renderTracks(d, n) {
-  const body = $("tracks-body");
-  body.replaceChildren(
+  $("tracks-body").replaceChildren(
     ...d.top_tracks.slice(0, n).map((r) =>
-      el("tr", { class: r.track_rank === 1 ? "top" : "" },
-        el("td", { class: "num" }, r.track_rank),
-        el("td", {}, el("div", { class: "track-cell" }, tile(r.track_name), el("span", {}, r.track_name))),
-        el("td", { class: "artist-cell" }, r.artist_name),
-        el("td", { class: "r" }, nf.format(r.full_plays)),
-        el("td", { class: "r" }, fmtMinutes(r.minutes_played))
+      el("tr", { class: r.track_rank === 1 ? "first" : "" },
+        el("td", {}, el("span", { class: "side-no" }, sideLabel(r.track_rank))),
+        el("td", {}, el("div", { class: "track-name", title: r.track_name }, r.track_name)),
+        el("td", {}, el("div", { class: "artist-name", title: r.artist_name }, r.artist_name)),
+        el("td", { class: "r num" }, nf.format(r.full_plays)),
+        el("td", { class: "r time" }, fmtTime(r.minutes_played))
       )
     )
   );
 }
 
 function setupTracksToggle(d) {
-  const buttons = [...$("tracks-toggle").querySelectorAll("button")];
-  buttons.forEach((b) =>
+  const group = $("tracks-toggle");
+  group.querySelectorAll("button").forEach((b) =>
     b.addEventListener("click", () => {
-      buttons.forEach((x) => x.classList.toggle("on", x === b));
+      setPressed(group, b);
       renderTracks(d, Number(b.dataset.n));
     })
   );
   renderTracks(d, 10);
 }
+
+// ---------- artist panel ----------
 
 function renderArtistPanel(d) {
   const select = $("artist-select");
@@ -140,19 +140,18 @@ function renderArtistPanel(d) {
 
   const show = (name) => {
     const a = d.top_artists.find((x) => x.artist_name === name);
-    const cover = $("artist-cover");
-    cover.style.background = gradientFor(name);
-    cover.textContent = initials(name);
-    $("artist-sub").textContent =
-      `#${a.artist_rank} · ${fmtMinutes(a.minutes_played)} · ${a.tracks} tracks · skips ${pct(a.skip_rate)}`;
+    $("artist-avatar").textContent = initials(name);
+    $("artist-sub").textContent = `#${a.artist_rank} · ${fmtTime(a.minutes_played)} · ${a.tracks} tracks · ${pct(a.skip_rate)} skipped`;
     const tracks = d.artist_tracks.filter((t) => t.artist_name === name);
     $("artist-tracks").replaceChildren(
-      ...tracks.map((t) => el("li", {}, el("span", {}, t.track_name), el("b", {}, `${t.full_plays} plays`)))
+      ...tracks.map((t) => el("li", {}, el("span", { title: t.track_name }, t.track_name), el("b", {}, `${t.full_plays} plays`)))
     );
   };
   select.addEventListener("change", () => show(select.value));
   show(top10[0].artist_name);
 }
+
+// ---------- stream activity (small bars, accent on the peak only) ----------
 
 let activityChart;
 
@@ -160,52 +159,47 @@ function activitySeries(d, view) {
   if (view === "weekday") {
     const sums = Array(7).fill(0);
     d.daily.forEach((r) => (sums[r.weekday_number - 1] += r.minutes_played));
-    // Mon..Sun order reads better
-    const order = [1, 2, 3, 4, 5, 6, 0];
-    return {
-      labels: order.map((i) => WEEKDAYS[i]),
-      values: order.map((i) => sums[i] / 60),
-      sub: "Hours listened by weekday",
-    };
+    const order = [1, 2, 3, 4, 5, 6, 0]; // Mon..Sun
+    return { labels: order.map((i) => WEEKDAYS[i]), names: order.map((i) => WEEKDAY_NAMES[i]), values: order.map((i) => sums[i] / 60) };
   }
   if (view === "hour") {
     const sums = Array(24).fill(0);
     d.heatmap.forEach((r) => (sums[r.hour] += r.minutes_played));
-    return {
-      labels: sums.map((_, h) => String(h).padStart(2, "0")),
-      values: sums.map((m) => m / 60),
-      sub: "Hours listened by hour of day",
-    };
+    const labels = sums.map((_, h) => String(h).padStart(2, "0"));
+    return { labels, names: labels.map((h) => `${h}:00`), values: sums.map((m) => m / 60) };
   }
-  return {
-    labels: d.monthly.map((m) => fmtDate(m.month, { month: "short" })),
-    values: d.monthly.map((m) => m.hours_played),
-    sub: "Hours listened by month",
-  };
+  const labels = d.monthly.map((m) => fmtDate(m.month, { month: "short" }));
+  return { labels, names: d.monthly.map((m) => fmtDate(m.month, { month: "long", year: "numeric" })), values: d.monthly.map((m) => m.hours_played) };
 }
 
 function renderActivity(d, view) {
   const s = activitySeries(d, view);
-  const max = Math.max(...s.values);
-  const peak = s.values.indexOf(max);
-  $("activity-sub").textContent = `${s.sub} · busiest: ${s.labels[peak]}`;
-  const colors = s.values.map((_, i) => (i === peak ? ACCENT : ACCENT_SOFT));
+  const peak = s.values.indexOf(Math.max(...s.values));
+  const what = { weekday: "by weekday", hour: "by hour of day", month: "by month" }[view];
+  $("activity-sub").textContent = `Hours listened ${what}, busiest ${s.names[peak]}`;
 
   if (activityChart) activityChart.destroy();
   activityChart = new Chart($("activity-chart"), {
     type: "bar",
     data: {
       labels: s.labels,
-      datasets: [{ data: s.values, backgroundColor: colors, borderRadius: 8, borderSkipped: false, maxBarThickness: 30 }],
+      datasets: [{
+        data: s.values,
+        backgroundColor: s.values.map((_, i) => (i === peak ? ACCENT : NEUTRAL_BAR)),
+        borderRadius: 4,
+        borderSkipped: false,
+        maxBarThickness: 24,
+      }],
     },
     options: {
       maintainAspectRatio: false,
+      animation: { duration: 300 },
       plugins: {
         legend: { display: false },
-        tooltip: { callbacks: { label: (c) => `${c.parsed.y.toFixed(1)} hours` } },
+        tooltip: { callbacks: { title: (c) => s.names[c[0].dataIndex], label: (c) => `${c.parsed.y.toFixed(1)} h` } },
       },
       scales: {
-        x: { grid: { display: false }, border: { display: false }, ticks: { color: "#7b8780", font: { size: 10 }, maxRotation: 0, autoSkip: true } },
+        x: { grid: { display: false }, border: { display: false }, ticks: { color: MUTED, font: { family: MONO, size: 10 }, maxRotation: 0, autoSkipPadding: 8 } },
         y: { display: false, beginAtZero: true },
       },
     },
@@ -213,177 +207,200 @@ function renderActivity(d, view) {
 }
 
 function setupActivityToggle(d) {
-  const buttons = [...$("activity-toggle").querySelectorAll("button")];
-  buttons.forEach((b) =>
+  const group = $("activity-toggle");
+  group.querySelectorAll("button").forEach((b) =>
     b.addEventListener("click", () => {
-      buttons.forEach((x) => x.classList.toggle("on", x === b));
+      setPressed(group, b);
       renderActivity(d, b.dataset.view);
     })
   );
   renderActivity(d, "weekday");
 }
 
+// ---------- skip time: one stacked bar plus a list ----------
+
 function renderSkips(d) {
-  const colors = { "Over 90 s": ACCENT, "30-90 s": "#86d39f", "Under 30 s": "#1f2a24" };
+  const colors = { "Over 90 s": ACCENT, "30-90 s": "#a3a3a3", "Under 30 s": "#d4d4d8" };
   const labels = { "Over 90 s": "More than 90 s", "30-90 s": "30 to 90 s", "Under 30 s": "Less than 30 s" };
-  new Chart($("skip-chart"), {
-    type: "doughnut",
-    data: {
-      labels: d.skip_buckets.map((b) => labels[b.bucket]),
-      datasets: [{ data: d.skip_buckets.map((b) => b.plays), backgroundColor: d.skip_buckets.map((b) => colors[b.bucket]), borderWidth: 0 }],
-    },
-    options: {
-      cutout: "62%",
-      plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => `${nf.format(c.parsed)} plays` } } },
-    },
-  });
-  $("skip-legend").replaceChildren(
+  $("skip-bar").replaceChildren(
+    ...d.skip_buckets.map((b) => el("span", { style: `width:${b.share * 100}%;background:${colors[b.bucket]}`, title: `${labels[b.bucket]}: ${nf.format(b.plays)} plays` }))
+  );
+  $("skip-list").replaceChildren(
     ...d.skip_buckets.map((b) =>
       el("li", {}, el("span", { class: "dot", style: `background:${colors[b.bucket]}` }), labels[b.bucket], el("b", {}, pct(b.share)))
     )
   );
 }
 
+// ---------- also in rotation ----------
+
 function renderRotation(d) {
   $("rotation").replaceChildren(
     ...d.top_artists.slice(1, 6).map((a) =>
       el("li", {},
-        el("div", { class: "who" }, tile(a.artist_name),
-          el("div", {}, el("div", { class: "name" }, a.artist_name), el("div", { class: "muted" }, `${nf.format(a.full_plays)} full plays`))),
-        el("b", {}, fmtMinutes(a.minutes_played))
+        el("div", { class: "avatar" }, initials(a.artist_name)),
+        el("div", { class: "who" }, el("div", { class: "name" }, a.artist_name), el("p", { class: "meta mono" }, `${nf.format(a.full_plays)} full plays`)),
+        el("b", {}, fmtTime(a.minutes_played))
       )
     )
   );
 }
 
+// ---------- heatmap ----------
+
 function renderHeatmap(d) {
   const max = Math.max(...d.heatmap.map((r) => r.minutes_played));
-  const grid = $("heatmap");
   const nodes = [];
-  // Mon..Sun rows
-  for (const wd of [2, 3, 4, 5, 6, 7, 1]) {
+  for (const wd of [2, 3, 4, 5, 6, 7, 1]) { // Mon..Sun rows
     nodes.push(el("div", { class: "day" }, WEEKDAYS[wd - 1]));
     for (let h = 0; h < 24; h++) {
       const r = d.heatmap.find((x) => x.weekday_number === wd && x.hour === h);
       const t = r.minutes_played / max;
-      const cell = el("div", {
+      nodes.push(el("div", {
         class: "cell",
-        title: `${WEEKDAYS[wd - 1]} ${String(h).padStart(2, "0")}:00 · ${fmtMinutes(r.minutes_played)} · ${nf.format(r.plays)} plays`,
-        style: t > 0 ? `background: rgba(22, 163, 74, ${0.08 + 0.92 * Math.pow(t, 0.8)})` : "",
-      });
-      nodes.push(cell);
+        title: `${WEEKDAY_NAMES[wd - 1]} ${String(h).padStart(2, "0")}:00 · ${fmtTime(r.minutes_played)} · ${nf.format(r.plays)} plays`,
+        style: t > 0 ? `background: rgba(21, 128, 61, ${(0.06 + 0.94 * Math.pow(t, 1.1)).toFixed(3)})` : "",
+      }));
     }
   }
-  grid.replaceChildren(...nodes);
+  $("heatmap").replaceChildren(...nodes);
   $("heat-hours").replaceChildren(
     el("span", {}),
-    ...Array.from({ length: 24 }, (_, h) => el("span", {}, h % 3 === 0 ? String(h).padStart(2, "0") : ""))
+    ...Array.from({ length: 24 }, (_, h) => el("span", {}, h % 6 === 0 ? String(h).padStart(2, "0") : ""))
   );
+
+  const peak = d.heatmap.reduce((a, b) => (b.minutes_played > a.minutes_played ? b : a));
+  $("heat-peak").textContent =
+    `Busiest hour of the week: ${WEEKDAY_NAMES[peak.weekday_number - 1]} at ${String(peak.hour).padStart(2, "0")}:00, ${fmtTime(peak.minutes_played)} across the year`;
 }
+
+// ---------- obsessions ----------
 
 function renderObsessions(d) {
   const list = $("obsessions-list");
   if (!d.obsessions.length) {
-    list.replaceChildren(el("p", { class: "muted" }, "No obsessions this year."));
+    list.replaceChildren(el("li", { class: "sub" }, "No song crossed the line this year"));
     return;
   }
   list.replaceChildren(
     ...d.obsessions.map((o) =>
-      el("div", { class: "obsession" },
-        el("div", { class: "rank" }, `#${o.obsession_rank}`),
-        el("div", { class: "t" }, o.track_name),
-        el("div", { class: "a" }, o.artist_name),
-        el("div", { class: "big" }, `${o.peak_4_week_plays} plays`),
-        el("div", { class: "small" },
-          `in 4 weeks from ${fmtDate(o.peak_window_start, { day: "numeric", month: "short" })}, ` +
-          `${pct(o.share_in_peak)} of its plays all year`)
+      el("li", { class: "obsession" },
+        el("span", { class: "rank" }, String(o.obsession_rank).padStart(2, "0")),
+        el("div", {},
+          el("div", { class: "t", title: o.track_name }, o.track_name),
+          el("div", { class: "a" }, o.artist_name)),
+        el("div", { class: "bar-col" },
+          el("div", { class: "bar", title: `${pct(o.share_in_peak)} of its plays for the year` },
+            el("span", { style: `width:${o.share_in_peak * 100}%` })),
+          el("div", { class: "when mono" },
+            `${fmtDate(o.peak_window_start, { day: "numeric", month: "short" })} – ${fmtDate(o.peak_window_end, { day: "numeric", month: "short" })} · ${pct(o.share_in_peak)} of the year's plays`)),
+        el("div", { class: "fig" }, el("b", {}, o.peak_4_week_plays), el("span", {}, "plays in 4 weeks"))
       )
     )
   );
 }
 
+// ---------- month by month: the main chart ----------
+
 function renderMonthly(d) {
-  const peak = Math.max(...d.monthly.map((m) => m.hours_played));
-  new Chart($("monthly-chart"), {
-    type: "bar",
+  const values = d.monthly.map((m) => m.hours_played);
+  const peak = values.indexOf(Math.max(...values));
+  const pm = d.monthly[peak];
+  $("months-sub").textContent =
+    `Hours listened each month. Peak: ${fmtDate(pm.month, { month: "long", year: "numeric" })}, ${Math.round(pm.hours_played)} h, mostly ${pm.top_artist}`;
+
+  const ctx = $("monthly-chart").getContext("2d");
+  const fill = ctx.createLinearGradient(0, 0, 0, 320);
+  fill.addColorStop(0, "rgba(21, 128, 61, 0.14)");
+  fill.addColorStop(1, "rgba(21, 128, 61, 0)");
+
+  new Chart(ctx, {
+    type: "line",
     data: {
       labels: d.monthly.map((m) => fmtDate(m.month, { month: "short", year: "2-digit" })),
       datasets: [{
-        data: d.monthly.map((m) => m.hours_played),
-        backgroundColor: d.monthly.map((m) => (m.hours_played === peak ? ACCENT : "#bfe5cc")),
-        borderRadius: 10, borderSkipped: false, maxBarThickness: 44,
+        data: values,
+        borderColor: ACCENT,
+        borderWidth: 2,
+        backgroundColor: fill,
+        fill: true,
+        cubicInterpolationMode: "monotone",
+        pointRadius: values.map((_, i) => (i === peak ? 5 : 0)),
+        pointHoverRadius: 5,
+        pointBackgroundColor: ACCENT,
+        pointBorderColor: "#fff",
+        pointBorderWidth: 2,
       }],
     },
     options: {
       maintainAspectRatio: false,
+      interaction: { mode: "index", intersect: false },
       plugins: {
         legend: { display: false },
         tooltip: {
           callbacks: {
-            label: (c) => `${c.parsed.y} hours`,
+            title: (c) => fmtDate(d.monthly[c[0].dataIndex].month, { month: "long", year: "numeric" }),
+            label: (c) => `${c.parsed.y} h listened`,
             afterLabel: (c) => {
               const m = d.monthly[c.dataIndex];
-              return `Top artist: ${m.top_artist}\nSkipped: ${pct(m.skip_rate)}`;
+              return `Top artist: ${m.top_artist}\n${pct(m.skip_rate)} skipped`;
             },
           },
         },
       },
       scales: {
-        x: { grid: { display: false }, border: { display: false }, ticks: { color: "#7b8780", font: { size: 11 } } },
-        y: { beginAtZero: true, border: { display: false }, grid: { color: "#eef2ef" }, ticks: { color: "#7b8780", callback: (v) => `${v}h` } },
+        x: { grid: { display: false }, border: { display: false }, ticks: { color: MUTED, font: { family: MONO, size: 11 } } },
+        y: {
+          beginAtZero: true,
+          border: { display: false },
+          grid: { color: GRID },
+          ticks: { color: MUTED, font: { family: MONO, size: 11 }, callback: (v) => `${v} h`, maxTicksLimit: 5 },
+        },
       },
     },
     plugins: [{
-      // Top artist under each bar's value
-      id: "topArtist",
+      // Label the peak point with its top artist
+      id: "peakLabel",
       afterDatasetsDraw(chart) {
-        const { ctx } = chart;
-        const meta = chart.getDatasetMeta(0);
-        ctx.save();
-        ctx.font = "600 10px 'Plus Jakarta Sans', sans-serif";
-        ctx.fillStyle = "#55605a";
-        ctx.textAlign = "center";
-        meta.data.forEach((bar, i) => {
-          if (bar.width < 26) return; // too narrow to label (phones)
-          const name = d.monthly[i].top_artist;
-          const short = name.length > 9 ? name.slice(0, 8) + "…" : name;
-          ctx.fillText(short, bar.x, bar.y - 6);
-        });
-        ctx.restore();
+        const pt = chart.getDatasetMeta(0).data[peak];
+        if (!pt) return;
+        const c = chart.ctx;
+        c.save();
+        c.font = `500 12px ${MONO}`;
+        c.fillStyle = "#171717";
+        c.textAlign = "center";
+        c.fillText(`${Math.round(pm.hours_played)} h · ${pm.top_artist}`, pt.x, pt.y - 14);
+        c.restore();
       },
     }],
   });
 }
 
+// ---------- stats ----------
+
 function renderFacts(d) {
   const t = d.totals;
   const w = d.wrapped;
   const lib = d.library;
-  const change = (w.last_12_months_hours / w.wrapped_2025_hours - 1);
-  const facts = [
+  const change = w.last_12_months_hours / w.wrapped_2025_hours - 1;
+  const stats = [
     {
-      k: "Spotify's 2025 Wrapped",
-      v: `${nf.format(Math.round(w.wrapped_2025_hours))} h`,
-      d: `vs ${nf.format(Math.round(w.last_12_months_hours))} h in my last 12 months (${change >= 0 ? "+" : ""}${pct(change)}). Different periods, so a comparison, not a check.`,
+      k: "Last 12 months",
+      v: `${nf.format(Math.round(w.last_12_months_hours))} h`,
+      d: [el("span", { class: "up" }, `${change >= 0 ? "+" : ""}${pct(change)}`), ` vs Spotify's 2025 Wrapped (${nf.format(Math.round(w.wrapped_2025_hours))} h). Different periods, so a comparison`],
     },
     {
       k: "Days with music",
-      v: `${t.days_listened} / ${t.days_in_window}`,
-      d: `Longest streak: ${t.longest_streak_days} days in a row, ${fmtDate(t.longest_streak_start, { day: "numeric", month: "short" })} to ${fmtDate(t.longest_streak_end, { day: "numeric", month: "short" })}.`,
+      v: t.days_listened === t.days_in_window ? `All ${t.days_in_window}` : `${t.days_listened}`,
+      d: [t.days_listened === t.days_in_window
+        ? `${fmtDate(t.longest_streak_start, { day: "numeric", month: "short" })} to ${fmtDate(t.longest_streak_end, { day: "numeric", month: "short" })}, without a gap`
+        : `of ${t.days_in_window} days. Longest run: ${t.longest_streak_days} days`],
     },
-    {
-      k: "Liked but never played",
-      v: `${lib.never_played} of ${nf.format(lib.liked_songs)}`,
-      d: `Liked songs with no full play in the year. ${lib.played_10_plus} liked songs got 10+ plays.`,
-    },
-    {
-      k: "Daily average",
-      v: fmtMinutes((t.hours_played * 60) / t.days_in_window),
-      d: `${nf.format(Math.round(t.plays / t.days_in_window))} plays a day, ${pct(1 - t.full_plays / t.plays)} of them skipped inside 30 seconds.`,
-    },
+    { k: "Daily average", v: fmtTime((t.hours_played * 60) / t.days_in_window), d: [`${nf.format(Math.round(t.plays / t.days_in_window))} plays a day`] },
+    { k: `Liked songs never played`, v: `${lib.never_played}`, d: [`of ${nf.format(lib.liked_songs)} liked. ${lib.played_10_plus} got 10 or more plays`] },
   ];
   $("facts").replaceChildren(
-    ...facts.map((f) => el("div", { class: "fact" }, el("div", { class: "k" }, f.k), el("div", { class: "v" }, f.v), el("div", { class: "d" }, f.d)))
+    ...stats.map((s) => el("div", { class: "stat" }, el("div", { class: "k" }, s.k), el("div", { class: "v" }, s.v), el("div", { class: "d" }, ...s.d)))
   );
 }
 
@@ -391,7 +408,7 @@ function renderUpdated(d) {
   const when = new Date(d.exported_at);
   const day = when.toLocaleDateString("en-GB", { timeZone: "Africa/Nairobi", day: "numeric", month: "long", year: "numeric" });
   const time = when.toLocaleTimeString("en-GB", { timeZone: "Africa/Nairobi", hour: "2-digit", minute: "2-digit" });
-  $("updated").textContent = `Last updated on ${day} at ${time} (Nairobi) · latest play ${fmtDate(d.totals.window_end)}`;
+  $("updated").textContent = `Updated ${day}, ${time} Nairobi · latest play ${fmtDate(d.totals.window_end)}`;
 }
 
 // ---------- boot ----------
@@ -404,22 +421,27 @@ async function main() {
     if (!res.ok) throw new Error(res.status);
     d = await res.json();
   } catch (err) {
-    $("hero-lede").textContent = "Couldn't load data.json. Run export/export_data.py first.";
+    $("hero-lede").textContent = "The data file didn't load. Run export/export_data.py, then reload";
     return;
   }
 
-  Chart.defaults.font.family = "'Plus Jakarta Sans', system-ui, sans-serif";
+  if (window.Chart) {
+    Chart.defaults.font.family = "'Instrument Sans', system-ui, sans-serif";
+    Chart.defaults.color = MUTED;
+  }
   renderHero(d);
   setupTracksToggle(d);
   renderArtistPanel(d);
-  setupActivityToggle(d);
   renderSkips(d);
   renderRotation(d);
   renderHeatmap(d);
   renderObsessions(d);
-  renderMonthly(d);
   renderFacts(d);
   renderUpdated(d);
+  if (window.Chart) {
+    setupActivityToggle(d);
+    renderMonthly(d);
+  }
 }
 
 main();

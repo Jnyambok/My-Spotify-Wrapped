@@ -75,14 +75,15 @@ Spotify Wrapped arrives once a year, in early December, and only shows what Spot
 
 ## Design
 
-The look is based on a clean music-dashboard layout:
+The layout follows a music-dashboard reference: a main column with a top tracks table, and a sidebar with the artist panel, stream activity and skip time. The visual pass followed the [unslop](https://github.com/heydamir/unslop) method by Damir Sokolovsky (CC BY 4.0): quiet chrome, one accent, and the richness saved for one or two moments.
 
-- White cards on a soft off-white background, with generous whitespace.
-- A main column holding a hero header and a top tracks table with rounded rows; the highlighted row is tinted.
-- A right-hand sidebar card stacking the artist panel, stream activity bars (rounded, with the top day filled in the accent colour) and the skip-time donut.
-- One accent colour, used sparingly. Green replaces the reference's red.
-- **A soft green translucent glow behind the dashboard that follows the cursor.** It's a radial gradient positioned with CSS variables set on `mousemove`. It stays still on touch devices and when the visitor prefers reduced motion.
-- The export has no album art, so track and artist tiles use generated initials on gradients.
+- **Direction:** one person's year of listening, read like a record's liner notes. Personal, late-night, exact.
+- **Quiet chrome:** a graphite neutral ramp, hairline borders, one moss-green accent used for the #1 row, the peak bar and the peak point.
+- **Type:** Instrument Sans for the interface, Instrument Serif for the title and the record sleeve, Geist Mono with tabular figures for every number.
+- **The moment:** the #1 track drawn in CSS as a vinyl record sliding out of its sleeve, with the play count on the label.
+- **Signature:** top tracks are numbered like record sides, A1 to A5 then B1 to B5.
+- **Charts by kind:** the monthly line is the one main chart; stream activity is small bars; skip time is one stacked bar; obsessions are a ranked list with thin bars.
+- **The cursor light:** a faint green radial gradient that follows the pointer behind the cards. It stays still on touch screens and for visitors who prefer reduced motion.
 
 ## Privacy
 
@@ -199,3 +200,5 @@ My-Spotify-Wrapped/
 - **A static JSON file, not live queries.** The page needs no credentials, loads instantly, and keeps working if the sandbox tables expire.
 - **Aggregates only.** `data.json` holds top-50 lists, daily totals and patterns. There's no play-by-play log and no playlist names.
 - **The cursor glow** is one fixed radial gradient whose position is set from `pointermove` through CSS variables, throttled with `requestAnimationFrame`. It's off on touch screens and for visitors who prefer reduced motion.
+- **The right chart for the data.** A trend is a line, a comparison is bars, a share is one stacked bar instead of a donut. Only one chart is big, so the page has a hierarchy.
+- **No album art needed.** The export has no images, so the one visual moment is a record built in CSS, and artists get neutral initial avatars instead of colourful gradient tiles.

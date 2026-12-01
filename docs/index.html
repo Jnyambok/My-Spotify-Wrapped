@@ -4,124 +4,164 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Listening Year</title>
-  <meta name="description" content="My own Spotify listening year, modelled and tested with dbt on BigQuery: top tracks and artists, when I listen, how fast I skip, and the songs I was obsessed with.">
+  <meta name="description" content="A year of my Spotify listening, modelled and tested with dbt on BigQuery: top tracks and artists, when I listen, how fast I skip, and the songs I couldn't stop playing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="glow" aria-hidden="true"></div>
 
   <main class="shell">
-    <section class="card main">
+    <div class="main">
       <nav class="nav">
-        <span class="brand">MY LISTENING YEAR</span>
+        <a class="wordmark" href="#top">
+          <span class="mark" aria-hidden="true"></span>
+          My listening year
+        </a>
         <div class="links">
-          <a href="#tracks" class="active">Top tracks</a>
+          <a href="#tracks">Tracks</a>
           <a href="#when">When</a>
           <a href="#obsessions">Obsessions</a>
           <a href="#months">Months</a>
         </div>
+        <span class="period mono" id="period"></span>
       </nav>
 
-      <header class="hero">
-        <div class="cover" id="hero-cover"></div>
+      <header class="hero" id="top">
         <div class="hero-text">
-          <h1>My Listening Year</h1>
-          <p class="lede" id="hero-lede">Loading…</p>
-          <div class="meta" id="hero-meta"></div>
-          <div class="pills" id="hero-pills"></div>
+          <h1>My listening year</h1>
+          <p class="lede" id="hero-lede"></p>
+          <dl class="hero-stats" id="hero-stats"></dl>
         </div>
+
+        <figure class="record-stage" aria-label="Most played track">
+          <div class="sleeve">
+            <span class="sleeve-no mono">No. 1</span>
+            <span class="sleeve-title" id="sleeve-title"></span>
+            <span class="sleeve-artist" id="sleeve-artist"></span>
+          </div>
+          <div class="record" aria-hidden="true">
+            <div class="label">
+              <span class="label-plays mono" id="label-plays"></span>
+              <span class="label-hole"></span>
+              <span class="label-side mono">Side A · 33⅓</span>
+            </div>
+          </div>
+          <figcaption class="mono" id="record-caption"></figcaption>
+        </figure>
       </header>
 
-      <section id="tracks">
+      <section id="tracks" class="section">
         <div class="section-head">
-          <h2>Top tracks</h2>
-          <div class="toggle" id="tracks-toggle">
-            <button data-n="10" class="on">Top 10</button>
-            <button data-n="25">Top 25</button>
-            <button data-n="50">Top 50</button>
+          <div>
+            <h2>Top tracks</h2>
+            <p class="sub">Ranked by full plays, the plays that lasted 30 seconds or more</p>
+          </div>
+          <div class="segmented" id="tracks-toggle" role="group" aria-label="How many tracks">
+            <button type="button" data-n="10" aria-pressed="true">10</button>
+            <button type="button" data-n="25" aria-pressed="false">25</button>
+            <button type="button" data-n="50" aria-pressed="false">50</button>
           </div>
         </div>
         <div class="table-wrap">
           <table class="tracks">
             <thead>
-              <tr><th class="num">#</th><th>Track</th><th>Artist</th><th class="r">Full plays</th><th class="r">Time</th></tr>
+              <tr>
+                <th class="side-col" scope="col">Side</th>
+                <th scope="col">Track</th>
+                <th scope="col">Artist</th>
+                <th class="r" scope="col">Full plays</th>
+                <th class="r time-col" scope="col">Time</th>
+              </tr>
             </thead>
             <tbody id="tracks-body"></tbody>
           </table>
         </div>
-        <p class="note">Ranked by full plays: plays that lasted 30 seconds or more.</p>
       </section>
 
-      <section id="when">
-        <h2>When I listen</h2>
-        <p class="sub">Minutes listened by hour and weekday, Nairobi time. Darker means more.</p>
-        <div class="heatmap" id="heatmap"></div>
-        <div class="heat-hours" id="heat-hours"></div>
-      </section>
-
-      <section id="obsessions">
-        <h2>Obsessions</h2>
-        <p class="sub">Songs with at least 15 full plays packed into four weeks, holding most of their plays all year.</p>
-        <div class="obsessions" id="obsessions-list"></div>
-      </section>
-
-      <section id="months">
-        <h2>Month by month</h2>
-        <p class="sub">Hours listened each month, with that month's top artist.</p>
-        <div class="chart-box tall"><canvas id="monthly-chart"></canvas></div>
-      </section>
-
-      <section class="facts" id="facts"></section>
-    </section>
-
-    <aside class="card side">
-      <div class="panel artist">
-        <div class="artist-head">
-          <div class="cover small" id="artist-cover"></div>
+      <section id="when" class="section">
+        <div class="section-head">
           <div>
-            <select id="artist-select" aria-label="Choose an artist"></select>
-            <div class="muted" id="artist-sub"></div>
+            <h2>When I listen</h2>
+            <p class="sub">Time listened by hour and weekday, Nairobi time</p>
+          </div>
+          <div class="heat-legend mono" aria-hidden="true">
+            Less <span></span><span></span><span></span><span></span><span></span> More
+          </div>
+        </div>
+        <div class="heatmap" id="heatmap"></div>
+        <div class="heat-hours mono" id="heat-hours"></div>
+        <p class="sub heat-peak" id="heat-peak"></p>
+      </section>
+
+      <section id="obsessions" class="section">
+        <h2>Obsessions</h2>
+        <p class="sub">At least 15 full plays packed into four weeks, holding most of the song's plays for the year</p>
+        <ol class="obsessions" id="obsessions-list"></ol>
+      </section>
+
+      <section id="months" class="section">
+        <div class="section-head">
+          <div>
+            <h2>Month by month</h2>
+            <p class="sub" id="months-sub">Hours listened each month</p>
+          </div>
+        </div>
+        <div class="chart-box main-chart"><canvas id="monthly-chart" aria-label="Hours listened per month"></canvas></div>
+      </section>
+
+      <section class="section stats" id="facts"></section>
+    </div>
+
+    <aside class="side">
+      <div class="panel">
+        <div class="artist-head">
+          <div class="avatar large" id="artist-avatar"></div>
+          <div class="artist-pick">
+            <label class="select">
+              <span class="visually-hidden">Artist</span>
+              <select id="artist-select"></select>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <div class="meta mono" id="artist-sub"></div>
           </div>
         </div>
         <h3>Most played</h3>
-        <ul class="popular" id="artist-tracks"></ul>
+        <ol class="popular" id="artist-tracks"></ol>
       </div>
 
       <div class="panel">
         <div class="panel-head">
           <h3>Stream activity</h3>
-          <div class="mini-toggle" id="activity-toggle">
-            <button data-view="hour">D</button>
-            <button data-view="weekday" class="on">W</button>
-            <button data-view="month">M</button>
+          <div class="segmented small" id="activity-toggle" role="group" aria-label="Group by">
+            <button type="button" data-view="hour" aria-pressed="false">Hour</button>
+            <button type="button" data-view="weekday" aria-pressed="true">Day</button>
+            <button type="button" data-view="month" aria-pressed="false">Month</button>
           </div>
         </div>
-        <div class="muted" id="activity-sub"></div>
-        <div class="chart-box"><canvas id="activity-chart"></canvas></div>
+        <p class="meta" id="activity-sub"></p>
+        <div class="chart-box small-chart"><canvas id="activity-chart" aria-label="Hours listened"></canvas></div>
       </div>
 
       <div class="panel">
         <h3>Skip time</h3>
-        <div class="muted">How long a play lasts before I move on</div>
-        <div class="donut-row">
-          <div class="donut-box"><canvas id="skip-chart"></canvas></div>
-          <ul class="legend" id="skip-legend"></ul>
-        </div>
+        <p class="meta">How long a play lasts before I move on</p>
+        <div class="share-bar" id="skip-bar"></div>
+        <ul class="share-list" id="skip-list"></ul>
       </div>
 
       <div class="panel">
         <h3>Also in rotation</h3>
-        <ul class="rotation" id="rotation"></ul>
+        <ol class="rotation" id="rotation"></ol>
       </div>
     </aside>
   </main>
 
-  <footer class="footer">
+  <footer class="footer mono">
     <span id="updated"></span>
-    <span>Built with Python, BigQuery and dbt · <a href="https://github.com/Jnyambok/My-Spotify-Wrapped">Code on GitHub</a> · Not affiliated with Spotify</span>
+    <span>Python, BigQuery and dbt · <a href="https://github.com/Jnyambok/My-Spotify-Wrapped">Code on GitHub</a> · Not affiliated with Spotify</span>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
