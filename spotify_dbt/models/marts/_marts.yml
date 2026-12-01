@@ -1,0 +1,96 @@
+version: 2
+
+models:
+  - name: fct_daily_listening
+    description: One row per Nairobi day from the first play to the last, including days with no listening (date spine).
+    columns:
+      - name: day
+        data_tests:
+          - unique
+          - not_null
+      - name: minutes_played
+        data_tests:
+          - not_null
+
+  - name: fct_top_tracks
+    description: One row per track (artist + track name), ranked by full plays.
+    columns:
+      - name: track_rank
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_top_artists
+    description: One row per artist, ranked by minutes listened.
+    columns:
+      - name: artist_name
+        data_tests:
+          - unique
+          - not_null
+      - name: artist_rank
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_listening_heatmap
+    description: One row per weekday x hour in Nairobi time, 168 rows including empty slots.
+    columns:
+      - name: weekday_number
+        description: 1 = Sunday ... 7 = Saturday.
+        data_tests:
+          - not_null
+      - name: hour
+        data_tests:
+          - not_null
+
+  - name: fct_skip_buckets
+    description: Plays split by how long they lasted, for the skip-time donut.
+    columns:
+      - name: bucket
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Under 30 s', '30-90 s', 'Over 90 s']
+
+  - name: fct_monthly_listening
+    description: One row per calendar month, with that month's top artist.
+    columns:
+      - name: month
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_obsessions
+    description: Tracks with a burst of at least 15 full plays in four weeks that holds at least 60% of their plays.
+    columns:
+      - name: obsession_rank
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_library_unplayed
+    description: Each liked song with its full plays in the export window, matched on artist and track name.
+    columns:
+      - name: track_uri
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_listening_totals
+    description: One row of headline numbers, including the longest daily listening streak (gaps and islands).
+    columns:
+      - name: hours_played
+        data_tests:
+          - not_null
+      - name: longest_streak_days
+        data_tests:
+          - not_null
+
+  - name: fct_wrapped_2025
+    description: One row comparing Spotify's 2025 Wrapped hours with the last 12 months of plays. A comparison, not a reconciliation, since the periods differ.
+    columns:
+      - name: wrapped_2025_hours
+        data_tests:
+          - not_null

@@ -1,0 +1,4710 @@
+{
+ "totals": {
+  "hours_played": 709.3,
+  "plays": 23844,
+  "full_plays": 13770,
+  "artists": 1247,
+  "tracks": 4628,
+  "window_start": "2025-11-24",
+  "window_end": "2026-11-25",
+  "days_listened": 367,
+  "days_in_window": 367,
+  "longest_streak_days": 367,
+  "longest_streak_start": "2025-11-24",
+  "longest_streak_end": "2026-11-25"
+ },
+ "top_tracks": [
+  {
+   "track_rank": 1,
+   "artist_name": "Drake",
+   "track_name": "Plot Twist",
+   "plays": 123,
+   "full_plays": 100,
+   "minutes_played": 480.6,
+   "skip_rate": 0.187
+  },
+  {
+   "track_rank": 2,
+   "artist_name": "Tory Lanez",
+   "track_name": "The Color Violet",
+   "plays": 130,
+   "full_plays": 99,
+   "minutes_played": 418.7,
+   "skip_rate": 0.238
+  },
+  {
+   "track_rank": 3,
+   "artist_name": "Drake",
+   "track_name": "Make Them Cry",
+   "plays": 113,
+   "full_plays": 89,
+   "minutes_played": 475.3,
+   "skip_rate": 0.212
+  },
+  {
+   "track_rank": 4,
+   "artist_name": "Kehlani",
+   "track_name": "Can I",
+   "plays": 108,
+   "full_plays": 87,
+   "minutes_played": 288.8,
+   "skip_rate": 0.194
+  },
+  {
+   "track_rank": 5,
+   "artist_name": "Tory Lanez",
+   "track_name": "Collection",
+   "plays": 98,
+   "full_plays": 80,
+   "minutes_played": 292.6,
+   "skip_rate": 0.184
+  },
+  {
+   "track_rank": 6,
+   "artist_name": "Drake",
+   "track_name": "Janice STFU",
+   "plays": 113,
+   "full_plays": 78,
+   "minutes_played": 309.5,
+   "skip_rate": 0.31
+  },
+  {
+   "track_rank": 7,
+   "artist_name": "Tory Lanez",
+   "track_name": "Sex Songs",
+   "plays": 91,
+   "full_plays": 75,
+   "minutes_played": 374.7,
+   "skip_rate": 0.176
+  },
+  {
+   "track_rank": 8,
+   "artist_name": "Loe Shimmy",
+   "track_name": "3am",
+   "plays": 92,
+   "full_plays": 75,
+   "minutes_played": 193.8,
+   "skip_rate": 0.185
+  },
+  {
+   "track_rank": 9,
+   "artist_name": "Central Cee",
+   "track_name": "WAGWAN",
+   "plays": 87,
+   "full_plays": 68,
+   "minutes_played": 233.0,
+   "skip_rate": 0.218
+  },
+  {
+   "track_rank": 10,
+   "artist_name": "Drake",
+   "track_name": "Whisper My Name",
+   "plays": 90,
+   "full_plays": 67,
+   "minutes_played": 247.7,
+   "skip_rate": 0.256
+  },
+  {
+   "track_rank": 11,
+   "artist_name": "Drake",
+   "track_name": "Hurrr Nor Thurr (feat. Sexyy Red)",
+   "plays": 71,
+   "full_plays": 62,
+   "minutes_played": 220.4,
+   "skip_rate": 0.127
+  },
+  {
+   "track_rank": 12,
+   "artist_name": "Central Cee",
+   "track_name": "One Up",
+   "plays": 69,
+   "full_plays": 57,
+   "minutes_played": 158.0,
+   "skip_rate": 0.174
+  },
+  {
+   "track_rank": 13,
+   "artist_name": "A Boogie Wit da Hoodie",
+   "track_name": "Take Shots (feat. Tory Lanez)",
+   "plays": 57,
+   "full_plays": 52,
+   "minutes_played": 270.5,
+   "skip_rate": 0.088
+  },
+  {
+   "track_rank": 14,
+   "artist_name": "Drake",
+   "track_name": "Pussy & Millions (feat. Travis Scott)",
+   "plays": 60,
+   "full_plays": 52,
+   "minutes_played": 207.4,
+   "skip_rate": 0.133
+  },
+  {
+   "track_rank": 15,
+   "artist_name": "Tory Lanez",
+   "track_name": "Girls In The Room - Lost Tapes 2020",
+   "plays": 65,
+   "full_plays": 52,
+   "minutes_played": 157.5,
+   "skip_rate": 0.2
+  },
+  {
+   "track_rank": 16,
+   "artist_name": "Travis Scott",
+   "track_name": "Drugs You Should Try It",
+   "plays": 62,
+   "full_plays": 50,
+   "minutes_played": 207.6,
+   "skip_rate": 0.194
+  },
+  {
+   "track_rank": 17,
+   "artist_name": "Drake",
+   "track_name": "Burning Bridges",
+   "plays": 76,
+   "full_plays": 50,
+   "minutes_played": 166.5,
+   "skip_rate": 0.342
+  },
+  {
+   "track_rank": 18,
+   "artist_name": "Odeal",
+   "track_name": "Miami (feat. Leon Thomas)",
+   "plays": 54,
+   "full_plays": 47,
+   "minutes_played": 176.7,
+   "skip_rate": 0.13
+  },
+  {
+   "track_rank": 19,
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "SOMEBODY LOVES ME",
+   "plays": 65,
+   "full_plays": 47,
+   "minutes_played": 165.2,
+   "skip_rate": 0.277
+  },
+  {
+   "track_rank": 20,
+   "artist_name": "Drake",
+   "track_name": "F*****g Fans",
+   "plays": 57,
+   "full_plays": 46,
+   "minutes_played": 179.5,
+   "skip_rate": 0.193
+  },
+  {
+   "track_rank": 21,
+   "artist_name": "Drake",
+   "track_name": "I'm Spent (feat. Loe Shimmy)",
+   "plays": 70,
+   "full_plays": 46,
+   "minutes_played": 105.3,
+   "skip_rate": 0.343
+  },
+  {
+   "track_rank": 22,
+   "artist_name": "Sus",
+   "track_name": "Taliban",
+   "plays": 63,
+   "full_plays": 45,
+   "minutes_played": 120.8,
+   "skip_rate": 0.286
+  },
+  {
+   "track_rank": 23,
+   "artist_name": "Central Cee",
+   "track_name": "Booga",
+   "plays": 64,
+   "full_plays": 45,
+   "minutes_played": 90.0,
+   "skip_rate": 0.297
+  },
+  {
+   "track_rank": 24,
+   "artist_name": "FromJerome",
+   "track_name": "Brown Liquor Baby",
+   "plays": 51,
+   "full_plays": 43,
+   "minutes_played": 130.6,
+   "skip_rate": 0.157
+  },
+  {
+   "track_rank": 25,
+   "artist_name": "X.O",
+   "track_name": "Deja",
+   "plays": 51,
+   "full_plays": 43,
+   "minutes_played": 117.9,
+   "skip_rate": 0.157
+  },
+  {
+   "track_rank": 26,
+   "artist_name": "Drake",
+   "track_name": "Rusty Intro",
+   "plays": 59,
+   "full_plays": 42,
+   "minutes_played": 46.5,
+   "skip_rate": 0.288
+  },
+  {
+   "track_rank": 27,
+   "artist_name": "Central Cee",
+   "track_name": "Limitless",
+   "plays": 56,
+   "full_plays": 41,
+   "minutes_played": 151.1,
+   "skip_rate": 0.268
+  },
+  {
+   "track_rank": 28,
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "WHEN HE'S GONE",
+   "plays": 47,
+   "full_plays": 39,
+   "minutes_played": 151.1,
+   "skip_rate": 0.17
+  },
+  {
+   "track_rank": 29,
+   "artist_name": "Ryan Trey",
+   "track_name": "Change Of Plans",
+   "plays": 49,
+   "full_plays": 39,
+   "minutes_played": 150.5,
+   "skip_rate": 0.204
+  },
+  {
+   "track_rank": 30,
+   "artist_name": "J Balvin",
+   "track_name": "LA CANCI\u00d3N",
+   "plays": 53,
+   "full_plays": 37,
+   "minutes_played": 141.2,
+   "skip_rate": 0.302
+  },
+  {
+   "track_rank": 31,
+   "artist_name": "Dave",
+   "track_name": "Chapter 16 (feat. Kano)",
+   "plays": 41,
+   "full_plays": 36,
+   "minutes_played": 207.6,
+   "skip_rate": 0.122
+  },
+  {
+   "track_rank": 32,
+   "artist_name": "kwn",
+   "track_name": "back of the club",
+   "plays": 47,
+   "full_plays": 36,
+   "minutes_played": 155.3,
+   "skip_rate": 0.234
+  },
+  {
+   "track_rank": 33,
+   "artist_name": "Tory Lanez",
+   "track_name": "Swangin'",
+   "plays": 41,
+   "full_plays": 36,
+   "minutes_played": 118.3,
+   "skip_rate": 0.122
+  },
+  {
+   "track_rank": 34,
+   "artist_name": "Drake",
+   "track_name": "WNBA",
+   "plays": 56,
+   "full_plays": 34,
+   "minutes_played": 92.0,
+   "skip_rate": 0.393
+  },
+  {
+   "track_rank": 35,
+   "artist_name": "Hurricane Wisdom",
+   "track_name": "Clippers (feat. G Herbo)",
+   "plays": 45,
+   "full_plays": 34,
+   "minutes_played": 89.9,
+   "skip_rate": 0.244
+  },
+  {
+   "track_rank": 36,
+   "artist_name": "Dave",
+   "track_name": "My 27th Birthday",
+   "plays": 44,
+   "full_plays": 33,
+   "minutes_played": 274.2,
+   "skip_rate": 0.25
+  },
+  {
+   "track_rank": 37,
+   "artist_name": "Travis Scott",
+   "track_name": "CAN'T SAY",
+   "plays": 38,
+   "full_plays": 33,
+   "minutes_played": 139.5,
+   "skip_rate": 0.132
+  },
+  {
+   "track_rank": 38,
+   "artist_name": "Bad Bunny",
+   "track_name": "KETU TeCR\u00c9",
+   "plays": 42,
+   "full_plays": 33,
+   "minutes_played": 133.8,
+   "skip_rate": 0.214
+  },
+  {
+   "track_rank": 39,
+   "artist_name": "Headie One",
+   "track_name": "More Money More Problems",
+   "plays": 40,
+   "full_plays": 33,
+   "minutes_played": 112.7,
+   "skip_rate": 0.175
+  },
+  {
+   "track_rank": 40,
+   "artist_name": "Drake",
+   "track_name": "Dust",
+   "plays": 50,
+   "full_plays": 33,
+   "minutes_played": 94.6,
+   "skip_rate": 0.34
+  },
+  {
+   "track_rank": 41,
+   "artist_name": "Mariah the Scientist",
+   "track_name": "Is It a Crime",
+   "plays": 49,
+   "full_plays": 32,
+   "minutes_played": 116.6,
+   "skip_rate": 0.347
+  },
+  {
+   "track_rank": 42,
+   "artist_name": "Tory Lanez",
+   "track_name": "Distance",
+   "plays": 49,
+   "full_plays": 32,
+   "minutes_played": 87.7,
+   "skip_rate": 0.347
+  },
+  {
+   "track_rank": 43,
+   "artist_name": "X.O",
+   "track_name": "Madam",
+   "plays": 37,
+   "full_plays": 31,
+   "minutes_played": 100.3,
+   "skip_rate": 0.162
+  },
+  {
+   "track_rank": 44,
+   "artist_name": "Sus",
+   "track_name": "Narnia",
+   "plays": 37,
+   "full_plays": 31,
+   "minutes_played": 78.5,
+   "skip_rate": 0.162
+  },
+  {
+   "track_rank": 45,
+   "artist_name": "Eric IV",
+   "track_name": "Pretty & Bouji",
+   "plays": 39,
+   "full_plays": 31,
+   "minutes_played": 77.8,
+   "skip_rate": 0.205
+  },
+  {
+   "track_rank": 46,
+   "artist_name": "Drake",
+   "track_name": "Shabang",
+   "plays": 50,
+   "full_plays": 30,
+   "minutes_played": 88.6,
+   "skip_rate": 0.4
+  },
+  {
+   "track_rank": 47,
+   "artist_name": "Eric IV",
+   "track_name": "Glowin 4 Me",
+   "plays": 35,
+   "full_plays": 30,
+   "minutes_played": 70.8,
+   "skip_rate": 0.143
+  },
+  {
+   "track_rank": 48,
+   "artist_name": "Drake",
+   "track_name": "National Treasures",
+   "plays": 41,
+   "full_plays": 29,
+   "minutes_played": 67.8,
+   "skip_rate": 0.293
+  },
+  {
+   "track_rank": 49,
+   "artist_name": "Bad Bunny",
+   "track_name": "LO QUE LE PAS\u00d3 A HAWAii",
+   "plays": 42,
+   "full_plays": 28,
+   "minutes_played": 123.1,
+   "skip_rate": 0.333
+  },
+  {
+   "track_rank": 50,
+   "artist_name": "Pozer",
+   "track_name": "Shanghigh Noon",
+   "plays": 37,
+   "full_plays": 28,
+   "minutes_played": 98.7,
+   "skip_rate": 0.243
+  }
+ ],
+ "top_artists": [
+  {
+   "artist_rank": 1,
+   "artist_name": "Drake",
+   "minutes_played": 5499.0,
+   "plays": 2522,
+   "full_plays": 1548,
+   "tracks": 236,
+   "skip_rate": 0.386
+  },
+  {
+   "artist_rank": 2,
+   "artist_name": "Tory Lanez",
+   "minutes_played": 3058.9,
+   "plays": 1376,
+   "full_plays": 919,
+   "tracks": 178,
+   "skip_rate": 0.332
+  },
+  {
+   "artist_rank": 3,
+   "artist_name": "Central Cee",
+   "minutes_played": 1951.3,
+   "plays": 1155,
+   "full_plays": 712,
+   "tracks": 70,
+   "skip_rate": 0.384
+  },
+  {
+   "artist_rank": 4,
+   "artist_name": "Dave",
+   "minutes_played": 1423.0,
+   "plays": 510,
+   "full_plays": 305,
+   "tracks": 50,
+   "skip_rate": 0.402
+  },
+  {
+   "artist_rank": 5,
+   "artist_name": "Sus",
+   "minutes_played": 1134.2,
+   "plays": 583,
+   "full_plays": 410,
+   "tracks": 54,
+   "skip_rate": 0.297
+  },
+  {
+   "artist_rank": 6,
+   "artist_name": "Bad Bunny",
+   "minutes_played": 1024.0,
+   "plays": 548,
+   "full_plays": 292,
+   "tracks": 74,
+   "skip_rate": 0.467
+  },
+  {
+   "artist_rank": 7,
+   "artist_name": "PARTYNEXTDOOR",
+   "minutes_played": 972.8,
+   "plays": 385,
+   "full_plays": 277,
+   "tracks": 39,
+   "skip_rate": 0.281
+  },
+  {
+   "artist_rank": 8,
+   "artist_name": "Kehlani",
+   "minutes_played": 813.7,
+   "plays": 341,
+   "full_plays": 251,
+   "tracks": 36,
+   "skip_rate": 0.264
+  },
+  {
+   "artist_rank": 9,
+   "artist_name": "Travis Scott",
+   "minutes_played": 776.8,
+   "plays": 308,
+   "full_plays": 209,
+   "tracks": 49,
+   "skip_rate": 0.321
+  },
+  {
+   "artist_rank": 10,
+   "artist_name": "Digga",
+   "minutes_played": 644.2,
+   "plays": 329,
+   "full_plays": 238,
+   "tracks": 41,
+   "skip_rate": 0.277
+  },
+  {
+   "artist_rank": 11,
+   "artist_name": "Ryan Trey",
+   "minutes_played": 582.2,
+   "plays": 295,
+   "full_plays": 181,
+   "tracks": 32,
+   "skip_rate": 0.386
+  },
+  {
+   "artist_rank": 12,
+   "artist_name": "Odeal",
+   "minutes_played": 573.0,
+   "plays": 283,
+   "full_plays": 184,
+   "tracks": 38,
+   "skip_rate": 0.35
+  },
+  {
+   "artist_rank": 13,
+   "artist_name": "Karri",
+   "minutes_played": 486.3,
+   "plays": 295,
+   "full_plays": 202,
+   "tracks": 26,
+   "skip_rate": 0.315
+  },
+  {
+   "artist_rank": 14,
+   "artist_name": "41",
+   "minutes_played": 459.6,
+   "plays": 304,
+   "full_plays": 169,
+   "tracks": 25,
+   "skip_rate": 0.444
+  },
+  {
+   "artist_rank": 15,
+   "artist_name": "kwn",
+   "minutes_played": 422.1,
+   "plays": 164,
+   "full_plays": 121,
+   "tracks": 22,
+   "skip_rate": 0.262
+  },
+  {
+   "artist_rank": 16,
+   "artist_name": "6LACK",
+   "minutes_played": 397.6,
+   "plays": 216,
+   "full_plays": 118,
+   "tracks": 34,
+   "skip_rate": 0.454
+  },
+  {
+   "artist_rank": 17,
+   "artist_name": "Fumez The Engineer",
+   "minutes_played": 385.5,
+   "plays": 201,
+   "full_plays": 124,
+   "tracks": 40,
+   "skip_rate": 0.383
+  },
+  {
+   "artist_rank": 18,
+   "artist_name": "Gabzy",
+   "minutes_played": 381.1,
+   "plays": 209,
+   "full_plays": 132,
+   "tracks": 24,
+   "skip_rate": 0.368
+  },
+  {
+   "artist_rank": 19,
+   "artist_name": "Loe Shimmy",
+   "minutes_played": 377.9,
+   "plays": 283,
+   "full_plays": 162,
+   "tracks": 39,
+   "skip_rate": 0.428
+  },
+  {
+   "artist_rank": 20,
+   "artist_name": "Headie One",
+   "minutes_played": 373.6,
+   "plays": 193,
+   "full_plays": 126,
+   "tracks": 37,
+   "skip_rate": 0.347
+  }
+ ],
+ "artist_tracks": [
+  {
+   "artist_name": "Bad Bunny",
+   "track_name": "KETU TeCR\u00c9",
+   "full_plays": 33,
+   "minutes_played": 133.8
+  },
+  {
+   "artist_name": "Bad Bunny",
+   "track_name": "LO QUE LE PAS\u00d3 A HAWAii",
+   "full_plays": 28,
+   "minutes_played": 123.1
+  },
+  {
+   "artist_name": "Bad Bunny",
+   "track_name": "EL CL\u00faB",
+   "full_plays": 19,
+   "minutes_played": 75.3
+  },
+  {
+   "artist_name": "Bad Bunny",
+   "track_name": "DtMF",
+   "full_plays": 19,
+   "minutes_played": 66.0
+  },
+  {
+   "artist_name": "Bad Bunny",
+   "track_name": "Otro Atardecer",
+   "full_plays": 14,
+   "minutes_played": 57.2
+  },
+  {
+   "artist_name": "Central Cee",
+   "track_name": "WAGWAN",
+   "full_plays": 68,
+   "minutes_played": 233.0
+  },
+  {
+   "artist_name": "Central Cee",
+   "track_name": "One Up",
+   "full_plays": 57,
+   "minutes_played": 158.0
+  },
+  {
+   "artist_name": "Central Cee",
+   "track_name": "Booga",
+   "full_plays": 45,
+   "minutes_played": 90.0
+  },
+  {
+   "artist_name": "Central Cee",
+   "track_name": "Limitless",
+   "full_plays": 41,
+   "minutes_played": 151.1
+  },
+  {
+   "artist_name": "Central Cee",
+   "track_name": "Hate It Or Luv It",
+   "full_plays": 28,
+   "minutes_played": 67.6
+  },
+  {
+   "artist_name": "Dave",
+   "track_name": "Chapter 16 (feat. Kano)",
+   "full_plays": 36,
+   "minutes_played": 207.6
+  },
+  {
+   "artist_name": "Dave",
+   "track_name": "My 27th Birthday",
+   "full_plays": 33,
+   "minutes_played": 274.2
+  },
+  {
+   "artist_name": "Dave",
+   "track_name": "Sprinter",
+   "full_plays": 26,
+   "minutes_played": 101.3
+  },
+  {
+   "artist_name": "Dave",
+   "track_name": "Trojan Horse",
+   "full_plays": 22,
+   "minutes_played": 84.5
+  },
+  {
+   "artist_name": "Dave",
+   "track_name": "Raindance (feat. Tems)",
+   "full_plays": 21,
+   "minutes_played": 75.2
+  },
+  {
+   "artist_name": "Digga",
+   "track_name": "I\u2019m From\u2026",
+   "full_plays": 20,
+   "minutes_played": 67.7
+  },
+  {
+   "artist_name": "Digga",
+   "track_name": "TLC",
+   "full_plays": 16,
+   "minutes_played": 39.5
+  },
+  {
+   "artist_name": "Digga",
+   "track_name": "Kindness For Weakness",
+   "full_plays": 15,
+   "minutes_played": 43.8
+  },
+  {
+   "artist_name": "Digga",
+   "track_name": "Pump 101",
+   "full_plays": 15,
+   "minutes_played": 38.9
+  },
+  {
+   "artist_name": "Digga",
+   "track_name": "Bringing It Back",
+   "full_plays": 10,
+   "minutes_played": 38.8
+  },
+  {
+   "artist_name": "Drake",
+   "track_name": "Plot Twist",
+   "full_plays": 100,
+   "minutes_played": 480.6
+  },
+  {
+   "artist_name": "Drake",
+   "track_name": "Make Them Cry",
+   "full_plays": 89,
+   "minutes_played": 475.3
+  },
+  {
+   "artist_name": "Drake",
+   "track_name": "Janice STFU",
+   "full_plays": 78,
+   "minutes_played": 309.5
+  },
+  {
+   "artist_name": "Drake",
+   "track_name": "Whisper My Name",
+   "full_plays": 67,
+   "minutes_played": 247.7
+  },
+  {
+   "artist_name": "Drake",
+   "track_name": "Hurrr Nor Thurr (feat. Sexyy Red)",
+   "full_plays": 62,
+   "minutes_played": 220.4
+  },
+  {
+   "artist_name": "Kehlani",
+   "track_name": "Can I",
+   "full_plays": 87,
+   "minutes_played": 288.8
+  },
+  {
+   "artist_name": "Kehlani",
+   "track_name": "Toxic",
+   "full_plays": 21,
+   "minutes_played": 57.8
+  },
+  {
+   "artist_name": "Kehlani",
+   "track_name": "Sucia (feat. Jill Scott & Young Miko)",
+   "full_plays": 20,
+   "minutes_played": 86.9
+  },
+  {
+   "artist_name": "Kehlani",
+   "track_name": "Can You Blame Me (feat. Lucky Daye)",
+   "full_plays": 16,
+   "minutes_played": 49.8
+  },
+  {
+   "artist_name": "Kehlani",
+   "track_name": "F&MU",
+   "full_plays": 15,
+   "minutes_played": 33.9
+  },
+  {
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "SOMEBODY LOVES ME",
+   "full_plays": 47,
+   "minutes_played": 165.2
+  },
+  {
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "WHEN HE'S GONE",
+   "full_plays": 39,
+   "minutes_played": 151.1
+  },
+  {
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "C o n t r o l",
+   "full_plays": 19,
+   "minutes_played": 70.7
+  },
+  {
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "SOMETHING ABOUT YOU",
+   "full_plays": 16,
+   "minutes_played": 58.5
+  },
+  {
+   "artist_name": "PARTYNEXTDOOR",
+   "track_name": "S o r r y, B u t I\u2019 m O u t s i d e",
+   "full_plays": 15,
+   "minutes_played": 58.8
+  },
+  {
+   "artist_name": "Sus",
+   "track_name": "Taliban",
+   "full_plays": 45,
+   "minutes_played": 120.8
+  },
+  {
+   "artist_name": "Sus",
+   "track_name": "Narnia",
+   "full_plays": 31,
+   "minutes_played": 78.5
+  },
+  {
+   "artist_name": "Sus",
+   "track_name": "Gravedigga",
+   "full_plays": 26,
+   "minutes_played": 59.6
+  },
+  {
+   "artist_name": "Sus",
+   "track_name": "Freedoms Priceless",
+   "full_plays": 18,
+   "minutes_played": 63.9
+  },
+  {
+   "artist_name": "Sus",
+   "track_name": "Dug Out",
+   "full_plays": 16,
+   "minutes_played": 55.6
+  },
+  {
+   "artist_name": "Tory Lanez",
+   "track_name": "The Color Violet",
+   "full_plays": 99,
+   "minutes_played": 418.7
+  },
+  {
+   "artist_name": "Tory Lanez",
+   "track_name": "Collection",
+   "full_plays": 80,
+   "minutes_played": 292.6
+  },
+  {
+   "artist_name": "Tory Lanez",
+   "track_name": "Sex Songs",
+   "full_plays": 75,
+   "minutes_played": 374.7
+  },
+  {
+   "artist_name": "Tory Lanez",
+   "track_name": "Girls In The Room - Lost Tapes 2020",
+   "full_plays": 52,
+   "minutes_played": 157.5
+  },
+  {
+   "artist_name": "Tory Lanez",
+   "track_name": "Swangin'",
+   "full_plays": 36,
+   "minutes_played": 118.3
+  },
+  {
+   "artist_name": "Travis Scott",
+   "track_name": "Drugs You Should Try It",
+   "full_plays": 50,
+   "minutes_played": 207.6
+  },
+  {
+   "artist_name": "Travis Scott",
+   "track_name": "CAN'T SAY",
+   "full_plays": 33,
+   "minutes_played": 139.5
+  },
+  {
+   "artist_name": "Travis Scott",
+   "track_name": "MAFIA",
+   "full_plays": 27,
+   "minutes_played": 114.1
+  },
+  {
+   "artist_name": "Travis Scott",
+   "track_name": "WAKE UP",
+   "full_plays": 15,
+   "minutes_played": 39.1
+  },
+  {
+   "artist_name": "Travis Scott",
+   "track_name": "I KNOW ?",
+   "full_plays": 9,
+   "minutes_played": 29.6
+  }
+ ],
+ "daily": [
+  {
+   "day": "2025-11-24",
+   "weekday_number": 2,
+   "plays": 79,
+   "full_plays": 46,
+   "minutes_played": 124.1
+  },
+  {
+   "day": "2025-11-25",
+   "weekday_number": 3,
+   "plays": 8,
+   "full_plays": 3,
+   "minutes_played": 5.8
+  },
+  {
+   "day": "2025-11-26",
+   "weekday_number": 4,
+   "plays": 22,
+   "full_plays": 15,
+   "minutes_played": 43.5
+  },
+  {
+   "day": "2025-11-27",
+   "weekday_number": 5,
+   "plays": 144,
+   "full_plays": 91,
+   "minutes_played": 256.7
+  },
+  {
+   "day": "2025-11-28",
+   "weekday_number": 6,
+   "plays": 32,
+   "full_plays": 16,
+   "minutes_played": 36.9
+  },
+  {
+   "day": "2025-11-29",
+   "weekday_number": 7,
+   "plays": 93,
+   "full_plays": 70,
+   "minutes_played": 201.5
+  },
+  {
+   "day": "2025-11-30",
+   "weekday_number": 1,
+   "plays": 50,
+   "full_plays": 29,
+   "minutes_played": 84.6
+  },
+  {
+   "day": "2025-12-01",
+   "weekday_number": 2,
+   "plays": 68,
+   "full_plays": 47,
+   "minutes_played": 121.1
+  },
+  {
+   "day": "2025-12-02",
+   "weekday_number": 3,
+   "plays": 85,
+   "full_plays": 25,
+   "minutes_played": 64.9
+  },
+  {
+   "day": "2025-12-03",
+   "weekday_number": 4,
+   "plays": 31,
+   "full_plays": 13,
+   "minutes_played": 30.2
+  },
+  {
+   "day": "2025-12-04",
+   "weekday_number": 5,
+   "plays": 26,
+   "full_plays": 11,
+   "minutes_played": 30.3
+  },
+  {
+   "day": "2025-12-05",
+   "weekday_number": 6,
+   "plays": 88,
+   "full_plays": 59,
+   "minutes_played": 181.5
+  },
+  {
+   "day": "2025-12-06",
+   "weekday_number": 7,
+   "plays": 5,
+   "full_plays": 4,
+   "minutes_played": 20.8
+  },
+  {
+   "day": "2025-12-07",
+   "weekday_number": 1,
+   "plays": 41,
+   "full_plays": 29,
+   "minutes_played": 86.8
+  },
+  {
+   "day": "2025-12-08",
+   "weekday_number": 2,
+   "plays": 16,
+   "full_plays": 7,
+   "minutes_played": 14.5
+  },
+  {
+   "day": "2025-12-09",
+   "weekday_number": 3,
+   "plays": 90,
+   "full_plays": 33,
+   "minutes_played": 91.5
+  },
+  {
+   "day": "2025-12-10",
+   "weekday_number": 4,
+   "plays": 40,
+   "full_plays": 19,
+   "minutes_played": 55.7
+  },
+  {
+   "day": "2025-12-11",
+   "weekday_number": 5,
+   "plays": 55,
+   "full_plays": 38,
+   "minutes_played": 111.5
+  },
+  {
+   "day": "2025-12-12",
+   "weekday_number": 6,
+   "plays": 6,
+   "full_plays": 6,
+   "minutes_played": 20.3
+  },
+  {
+   "day": "2025-12-13",
+   "weekday_number": 7,
+   "plays": 36,
+   "full_plays": 26,
+   "minutes_played": 67.5
+  },
+  {
+   "day": "2025-12-14",
+   "weekday_number": 1,
+   "plays": 62,
+   "full_plays": 36,
+   "minutes_played": 100.1
+  },
+  {
+   "day": "2025-12-15",
+   "weekday_number": 2,
+   "plays": 117,
+   "full_plays": 44,
+   "minutes_played": 139.6
+  },
+  {
+   "day": "2025-12-16",
+   "weekday_number": 3,
+   "plays": 14,
+   "full_plays": 8,
+   "minutes_played": 22.3
+  },
+  {
+   "day": "2025-12-17",
+   "weekday_number": 4,
+   "plays": 129,
+   "full_plays": 29,
+   "minutes_played": 82.8
+  },
+  {
+   "day": "2025-12-18",
+   "weekday_number": 5,
+   "plays": 40,
+   "full_plays": 24,
+   "minutes_played": 58.9
+  },
+  {
+   "day": "2025-12-19",
+   "weekday_number": 6,
+   "plays": 155,
+   "full_plays": 41,
+   "minutes_played": 96.5
+  },
+  {
+   "day": "2025-12-20",
+   "weekday_number": 7,
+   "plays": 90,
+   "full_plays": 36,
+   "minutes_played": 92.4
+  },
+  {
+   "day": "2025-12-21",
+   "weekday_number": 1,
+   "plays": 1,
+   "full_plays": 1,
+   "minutes_played": 1.1
+  },
+  {
+   "day": "2025-12-22",
+   "weekday_number": 2,
+   "plays": 56,
+   "full_plays": 34,
+   "minutes_played": 95.5
+  },
+  {
+   "day": "2025-12-23",
+   "weekday_number": 3,
+   "plays": 62,
+   "full_plays": 28,
+   "minutes_played": 93.1
+  },
+  {
+   "day": "2025-12-24",
+   "weekday_number": 4,
+   "plays": 39,
+   "full_plays": 25,
+   "minutes_played": 72.8
+  },
+  {
+   "day": "2025-12-25",
+   "weekday_number": 5,
+   "plays": 67,
+   "full_plays": 43,
+   "minutes_played": 125.5
+  },
+  {
+   "day": "2025-12-26",
+   "weekday_number": 6,
+   "plays": 5,
+   "full_plays": 3,
+   "minutes_played": 4.0
+  },
+  {
+   "day": "2025-12-27",
+   "weekday_number": 7,
+   "plays": 88,
+   "full_plays": 56,
+   "minutes_played": 169.0
+  },
+  {
+   "day": "2025-12-28",
+   "weekday_number": 1,
+   "plays": 30,
+   "full_plays": 14,
+   "minutes_played": 47.8
+  },
+  {
+   "day": "2025-12-29",
+   "weekday_number": 2,
+   "plays": 64,
+   "full_plays": 31,
+   "minutes_played": 86.7
+  },
+  {
+   "day": "2025-12-30",
+   "weekday_number": 3,
+   "plays": 20,
+   "full_plays": 16,
+   "minutes_played": 38.7
+  },
+  {
+   "day": "2025-12-31",
+   "weekday_number": 4,
+   "plays": 180,
+   "full_plays": 54,
+   "minutes_played": 169.3
+  },
+  {
+   "day": "2026-01-01",
+   "weekday_number": 5,
+   "plays": 74,
+   "full_plays": 24,
+   "minutes_played": 76.0
+  },
+  {
+   "day": "2026-01-02",
+   "weekday_number": 6,
+   "plays": 140,
+   "full_plays": 64,
+   "minutes_played": 190.3
+  },
+  {
+   "day": "2026-01-03",
+   "weekday_number": 7,
+   "plays": 80,
+   "full_plays": 59,
+   "minutes_played": 183.1
+  },
+  {
+   "day": "2026-01-04",
+   "weekday_number": 1,
+   "plays": 51,
+   "full_plays": 31,
+   "minutes_played": 86.9
+  },
+  {
+   "day": "2026-01-05",
+   "weekday_number": 2,
+   "plays": 61,
+   "full_plays": 25,
+   "minutes_played": 77.7
+  },
+  {
+   "day": "2026-01-06",
+   "weekday_number": 3,
+   "plays": 152,
+   "full_plays": 25,
+   "minutes_played": 67.4
+  },
+  {
+   "day": "2026-01-07",
+   "weekday_number": 4,
+   "plays": 150,
+   "full_plays": 61,
+   "minutes_played": 187.3
+  },
+  {
+   "day": "2026-01-08",
+   "weekday_number": 5,
+   "plays": 17,
+   "full_plays": 9,
+   "minutes_played": 31.4
+  },
+  {
+   "day": "2026-01-09",
+   "weekday_number": 6,
+   "plays": 68,
+   "full_plays": 52,
+   "minutes_played": 173.8
+  },
+  {
+   "day": "2026-01-10",
+   "weekday_number": 7,
+   "plays": 67,
+   "full_plays": 52,
+   "minutes_played": 143.7
+  },
+  {
+   "day": "2026-01-11",
+   "weekday_number": 1,
+   "plays": 76,
+   "full_plays": 63,
+   "minutes_played": 223.2
+  },
+  {
+   "day": "2026-01-12",
+   "weekday_number": 2,
+   "plays": 87,
+   "full_plays": 52,
+   "minutes_played": 152.5
+  },
+  {
+   "day": "2026-01-13",
+   "weekday_number": 3,
+   "plays": 29,
+   "full_plays": 23,
+   "minutes_played": 57.3
+  },
+  {
+   "day": "2026-01-14",
+   "weekday_number": 4,
+   "plays": 62,
+   "full_plays": 46,
+   "minutes_played": 128.3
+  },
+  {
+   "day": "2026-01-15",
+   "weekday_number": 5,
+   "plays": 16,
+   "full_plays": 11,
+   "minutes_played": 30.3
+  },
+  {
+   "day": "2026-01-16",
+   "weekday_number": 6,
+   "plays": 71,
+   "full_plays": 54,
+   "minutes_played": 159.0
+  },
+  {
+   "day": "2026-01-17",
+   "weekday_number": 7,
+   "plays": 21,
+   "full_plays": 9,
+   "minutes_played": 20.4
+  },
+  {
+   "day": "2026-01-18",
+   "weekday_number": 1,
+   "plays": 108,
+   "full_plays": 17,
+   "minutes_played": 55.5
+  },
+  {
+   "day": "2026-01-19",
+   "weekday_number": 2,
+   "plays": 45,
+   "full_plays": 38,
+   "minutes_played": 119.5
+  },
+  {
+   "day": "2026-01-20",
+   "weekday_number": 3,
+   "plays": 32,
+   "full_plays": 27,
+   "minutes_played": 69.6
+  },
+  {
+   "day": "2026-01-21",
+   "weekday_number": 4,
+   "plays": 30,
+   "full_plays": 21,
+   "minutes_played": 87.1
+  },
+  {
+   "day": "2026-01-22",
+   "weekday_number": 5,
+   "plays": 101,
+   "full_plays": 72,
+   "minutes_played": 211.0
+  },
+  {
+   "day": "2026-01-23",
+   "weekday_number": 6,
+   "plays": 63,
+   "full_plays": 43,
+   "minutes_played": 114.5
+  },
+  {
+   "day": "2026-01-24",
+   "weekday_number": 7,
+   "plays": 17,
+   "full_plays": 4,
+   "minutes_played": 7.4
+  },
+  {
+   "day": "2026-01-25",
+   "weekday_number": 1,
+   "plays": 26,
+   "full_plays": 13,
+   "minutes_played": 53.6
+  },
+  {
+   "day": "2026-01-26",
+   "weekday_number": 2,
+   "plays": 9,
+   "full_plays": 6,
+   "minutes_played": 10.7
+  },
+  {
+   "day": "2026-01-27",
+   "weekday_number": 3,
+   "plays": 87,
+   "full_plays": 50,
+   "minutes_played": 155.2
+  },
+  {
+   "day": "2026-01-28",
+   "weekday_number": 4,
+   "plays": 50,
+   "full_plays": 21,
+   "minutes_played": 54.0
+  },
+  {
+   "day": "2026-01-29",
+   "weekday_number": 5,
+   "plays": 89,
+   "full_plays": 81,
+   "minutes_played": 222.8
+  },
+  {
+   "day": "2026-01-30",
+   "weekday_number": 6,
+   "plays": 20,
+   "full_plays": 13,
+   "minutes_played": 33.7
+  },
+  {
+   "day": "2026-01-31",
+   "weekday_number": 7,
+   "plays": 130,
+   "full_plays": 66,
+   "minutes_played": 189.6
+  },
+  {
+   "day": "2026-02-01",
+   "weekday_number": 1,
+   "plays": 50,
+   "full_plays": 36,
+   "minutes_played": 115.5
+  },
+  {
+   "day": "2026-02-02",
+   "weekday_number": 2,
+   "plays": 64,
+   "full_plays": 48,
+   "minutes_played": 197.8
+  },
+  {
+   "day": "2026-02-03",
+   "weekday_number": 3,
+   "plays": 20,
+   "full_plays": 12,
+   "minutes_played": 26.3
+  },
+  {
+   "day": "2026-02-04",
+   "weekday_number": 4,
+   "plays": 37,
+   "full_plays": 29,
+   "minutes_played": 90.9
+  },
+  {
+   "day": "2026-02-05",
+   "weekday_number": 5,
+   "plays": 14,
+   "full_plays": 8,
+   "minutes_played": 21.6
+  },
+  {
+   "day": "2026-02-06",
+   "weekday_number": 6,
+   "plays": 67,
+   "full_plays": 21,
+   "minutes_played": 69.6
+  },
+  {
+   "day": "2026-02-07",
+   "weekday_number": 7,
+   "plays": 18,
+   "full_plays": 10,
+   "minutes_played": 19.4
+  },
+  {
+   "day": "2026-02-08",
+   "weekday_number": 1,
+   "plays": 50,
+   "full_plays": 31,
+   "minutes_played": 96.4
+  },
+  {
+   "day": "2026-02-09",
+   "weekday_number": 2,
+   "plays": 44,
+   "full_plays": 27,
+   "minutes_played": 82.7
+  },
+  {
+   "day": "2026-02-10",
+   "weekday_number": 3,
+   "plays": 14,
+   "full_plays": 11,
+   "minutes_played": 32.9
+  },
+  {
+   "day": "2026-02-11",
+   "weekday_number": 4,
+   "plays": 129,
+   "full_plays": 28,
+   "minutes_played": 77.3
+  },
+  {
+   "day": "2026-02-12",
+   "weekday_number": 5,
+   "plays": 14,
+   "full_plays": 9,
+   "minutes_played": 30.5
+  },
+  {
+   "day": "2026-02-13",
+   "weekday_number": 6,
+   "plays": 131,
+   "full_plays": 65,
+   "minutes_played": 196.5
+  },
+  {
+   "day": "2026-02-14",
+   "weekday_number": 7,
+   "plays": 16,
+   "full_plays": 11,
+   "minutes_played": 42.1
+  },
+  {
+   "day": "2026-02-15",
+   "weekday_number": 1,
+   "plays": 33,
+   "full_plays": 16,
+   "minutes_played": 42.6
+  },
+  {
+   "day": "2026-02-16",
+   "weekday_number": 2,
+   "plays": 281,
+   "full_plays": 8,
+   "minutes_played": 28.8
+  },
+  {
+   "day": "2026-02-17",
+   "weekday_number": 3,
+   "plays": 32,
+   "full_plays": 24,
+   "minutes_played": 70.3
+  },
+  {
+   "day": "2026-02-18",
+   "weekday_number": 4,
+   "plays": 35,
+   "full_plays": 24,
+   "minutes_played": 65.2
+  },
+  {
+   "day": "2026-02-19",
+   "weekday_number": 5,
+   "plays": 26,
+   "full_plays": 13,
+   "minutes_played": 35.3
+  },
+  {
+   "day": "2026-02-20",
+   "weekday_number": 6,
+   "plays": 61,
+   "full_plays": 39,
+   "minutes_played": 126.8
+  },
+  {
+   "day": "2026-02-21",
+   "weekday_number": 7,
+   "plays": 109,
+   "full_plays": 52,
+   "minutes_played": 175.5
+  },
+  {
+   "day": "2026-02-22",
+   "weekday_number": 1,
+   "plays": 32,
+   "full_plays": 24,
+   "minutes_played": 70.1
+  },
+  {
+   "day": "2026-02-23",
+   "weekday_number": 2,
+   "plays": 55,
+   "full_plays": 29,
+   "minutes_played": 80.6
+  },
+  {
+   "day": "2026-02-24",
+   "weekday_number": 3,
+   "plays": 57,
+   "full_plays": 43,
+   "minutes_played": 108.8
+  },
+  {
+   "day": "2026-02-25",
+   "weekday_number": 4,
+   "plays": 68,
+   "full_plays": 48,
+   "minutes_played": 164.8
+  },
+  {
+   "day": "2026-02-26",
+   "weekday_number": 5,
+   "plays": 88,
+   "full_plays": 19,
+   "minutes_played": 76.7
+  },
+  {
+   "day": "2026-02-27",
+   "weekday_number": 6,
+   "plays": 16,
+   "full_plays": 3,
+   "minutes_played": 7.6
+  },
+  {
+   "day": "2026-02-28",
+   "weekday_number": 7,
+   "plays": 74,
+   "full_plays": 65,
+   "minutes_played": 215.7
+  },
+  {
+   "day": "2026-03-01",
+   "weekday_number": 1,
+   "plays": 57,
+   "full_plays": 44,
+   "minutes_played": 146.6
+  },
+  {
+   "day": "2026-03-02",
+   "weekday_number": 2,
+   "plays": 22,
+   "full_plays": 16,
+   "minutes_played": 47.3
+  },
+  {
+   "day": "2026-03-03",
+   "weekday_number": 3,
+   "plays": 24,
+   "full_plays": 12,
+   "minutes_played": 41.0
+  },
+  {
+   "day": "2026-03-04",
+   "weekday_number": 4,
+   "plays": 37,
+   "full_plays": 35,
+   "minutes_played": 110.9
+  },
+  {
+   "day": "2026-03-05",
+   "weekday_number": 5,
+   "plays": 35,
+   "full_plays": 22,
+   "minutes_played": 65.9
+  },
+  {
+   "day": "2026-03-06",
+   "weekday_number": 6,
+   "plays": 46,
+   "full_plays": 22,
+   "minutes_played": 59.6
+  },
+  {
+   "day": "2026-03-07",
+   "weekday_number": 7,
+   "plays": 101,
+   "full_plays": 75,
+   "minutes_played": 247.8
+  },
+  {
+   "day": "2026-03-08",
+   "weekday_number": 1,
+   "plays": 16,
+   "full_plays": 0,
+   "minutes_played": 1.3
+  },
+  {
+   "day": "2026-03-09",
+   "weekday_number": 2,
+   "plays": 11,
+   "full_plays": 4,
+   "minutes_played": 9.9
+  },
+  {
+   "day": "2026-03-10",
+   "weekday_number": 3,
+   "plays": 46,
+   "full_plays": 32,
+   "minutes_played": 98.2
+  },
+  {
+   "day": "2026-03-11",
+   "weekday_number": 4,
+   "plays": 40,
+   "full_plays": 31,
+   "minutes_played": 88.9
+  },
+  {
+   "day": "2026-03-12",
+   "weekday_number": 5,
+   "plays": 23,
+   "full_plays": 12,
+   "minutes_played": 29.8
+  },
+  {
+   "day": "2026-03-13",
+   "weekday_number": 6,
+   "plays": 67,
+   "full_plays": 44,
+   "minutes_played": 129.2
+  },
+  {
+   "day": "2026-03-14",
+   "weekday_number": 7,
+   "plays": 141,
+   "full_plays": 87,
+   "minutes_played": 250.4
+  },
+  {
+   "day": "2026-03-15",
+   "weekday_number": 1,
+   "plays": 26,
+   "full_plays": 17,
+   "minutes_played": 38.8
+  },
+  {
+   "day": "2026-03-16",
+   "weekday_number": 2,
+   "plays": 69,
+   "full_plays": 44,
+   "minutes_played": 128.7
+  },
+  {
+   "day": "2026-03-17",
+   "weekday_number": 3,
+   "plays": 24,
+   "full_plays": 17,
+   "minutes_played": 38.8
+  },
+  {
+   "day": "2026-03-18",
+   "weekday_number": 4,
+   "plays": 120,
+   "full_plays": 58,
+   "minutes_played": 158.8
+  },
+  {
+   "day": "2026-03-19",
+   "weekday_number": 5,
+   "plays": 89,
+   "full_plays": 61,
+   "minutes_played": 199.2
+  },
+  {
+   "day": "2026-03-20",
+   "weekday_number": 6,
+   "plays": 123,
+   "full_plays": 86,
+   "minutes_played": 247.7
+  },
+  {
+   "day": "2026-03-21",
+   "weekday_number": 7,
+   "plays": 43,
+   "full_plays": 35,
+   "minutes_played": 106.1
+  },
+  {
+   "day": "2026-03-22",
+   "weekday_number": 1,
+   "plays": 52,
+   "full_plays": 42,
+   "minutes_played": 124.2
+  },
+  {
+   "day": "2026-03-23",
+   "weekday_number": 2,
+   "plays": 54,
+   "full_plays": 41,
+   "minutes_played": 118.9
+  },
+  {
+   "day": "2026-03-24",
+   "weekday_number": 3,
+   "plays": 75,
+   "full_plays": 32,
+   "minutes_played": 85.8
+  },
+  {
+   "day": "2026-03-25",
+   "weekday_number": 4,
+   "plays": 152,
+   "full_plays": 34,
+   "minutes_played": 86.8
+  },
+  {
+   "day": "2026-03-26",
+   "weekday_number": 5,
+   "plays": 90,
+   "full_plays": 58,
+   "minutes_played": 165.4
+  },
+  {
+   "day": "2026-03-27",
+   "weekday_number": 6,
+   "plays": 90,
+   "full_plays": 58,
+   "minutes_played": 161.6
+  },
+  {
+   "day": "2026-03-28",
+   "weekday_number": 7,
+   "plays": 63,
+   "full_plays": 47,
+   "minutes_played": 133.3
+  },
+  {
+   "day": "2026-03-29",
+   "weekday_number": 1,
+   "plays": 82,
+   "full_plays": 49,
+   "minutes_played": 136.9
+  },
+  {
+   "day": "2026-03-30",
+   "weekday_number": 2,
+   "plays": 31,
+   "full_plays": 18,
+   "minutes_played": 57.3
+  },
+  {
+   "day": "2026-03-31",
+   "weekday_number": 3,
+   "plays": 61,
+   "full_plays": 36,
+   "minutes_played": 100.4
+  },
+  {
+   "day": "2026-04-01",
+   "weekday_number": 4,
+   "plays": 41,
+   "full_plays": 30,
+   "minutes_played": 81.4
+  },
+  {
+   "day": "2026-04-02",
+   "weekday_number": 5,
+   "plays": 86,
+   "full_plays": 37,
+   "minutes_played": 109.8
+  },
+  {
+   "day": "2026-04-03",
+   "weekday_number": 6,
+   "plays": 21,
+   "full_plays": 13,
+   "minutes_played": 38.5
+  },
+  {
+   "day": "2026-04-04",
+   "weekday_number": 7,
+   "plays": 170,
+   "full_plays": 141,
+   "minutes_played": 462.8
+  },
+  {
+   "day": "2026-04-05",
+   "weekday_number": 1,
+   "plays": 228,
+   "full_plays": 89,
+   "minutes_played": 249.4
+  },
+  {
+   "day": "2026-04-06",
+   "weekday_number": 2,
+   "plays": 265,
+   "full_plays": 43,
+   "minutes_played": 125.0
+  },
+  {
+   "day": "2026-04-07",
+   "weekday_number": 3,
+   "plays": 75,
+   "full_plays": 20,
+   "minutes_played": 60.8
+  },
+  {
+   "day": "2026-04-08",
+   "weekday_number": 4,
+   "plays": 30,
+   "full_plays": 11,
+   "minutes_played": 29.7
+  },
+  {
+   "day": "2026-04-09",
+   "weekday_number": 5,
+   "plays": 48,
+   "full_plays": 32,
+   "minutes_played": 78.4
+  },
+  {
+   "day": "2026-04-10",
+   "weekday_number": 6,
+   "plays": 2,
+   "full_plays": 0,
+   "minutes_played": 0.1
+  },
+  {
+   "day": "2026-04-11",
+   "weekday_number": 7,
+   "plays": 70,
+   "full_plays": 30,
+   "minutes_played": 100.4
+  },
+  {
+   "day": "2026-04-12",
+   "weekday_number": 1,
+   "plays": 293,
+   "full_plays": 55,
+   "minutes_played": 175.4
+  },
+  {
+   "day": "2026-04-13",
+   "weekday_number": 2,
+   "plays": 34,
+   "full_plays": 19,
+   "minutes_played": 50.0
+  },
+  {
+   "day": "2026-04-14",
+   "weekday_number": 3,
+   "plays": 46,
+   "full_plays": 26,
+   "minutes_played": 75.2
+  },
+  {
+   "day": "2026-04-15",
+   "weekday_number": 4,
+   "plays": 36,
+   "full_plays": 23,
+   "minutes_played": 60.4
+  },
+  {
+   "day": "2026-04-16",
+   "weekday_number": 5,
+   "plays": 16,
+   "full_plays": 13,
+   "minutes_played": 36.6
+  },
+  {
+   "day": "2026-04-17",
+   "weekday_number": 6,
+   "plays": 161,
+   "full_plays": 131,
+   "minutes_played": 402.4
+  },
+  {
+   "day": "2026-04-18",
+   "weekday_number": 7,
+   "plays": 74,
+   "full_plays": 52,
+   "minutes_played": 141.6
+  },
+  {
+   "day": "2026-04-19",
+   "weekday_number": 1,
+   "plays": 141,
+   "full_plays": 86,
+   "minutes_played": 219.5
+  },
+  {
+   "day": "2026-04-20",
+   "weekday_number": 2,
+   "plays": 8,
+   "full_plays": 4,
+   "minutes_played": 10.7
+  },
+  {
+   "day": "2026-04-21",
+   "weekday_number": 3,
+   "plays": 291,
+   "full_plays": 21,
+   "minutes_played": 74.3
+  },
+  {
+   "day": "2026-04-22",
+   "weekday_number": 4,
+   "plays": 45,
+   "full_plays": 29,
+   "minutes_played": 83.4
+  },
+  {
+   "day": "2026-04-23",
+   "weekday_number": 5,
+   "plays": 43,
+   "full_plays": 19,
+   "minutes_played": 53.1
+  },
+  {
+   "day": "2026-04-24",
+   "weekday_number": 6,
+   "plays": 72,
+   "full_plays": 47,
+   "minutes_played": 147.4
+  },
+  {
+   "day": "2026-04-25",
+   "weekday_number": 7,
+   "plays": 55,
+   "full_plays": 41,
+   "minutes_played": 129.5
+  },
+  {
+   "day": "2026-04-26",
+   "weekday_number": 1,
+   "plays": 58,
+   "full_plays": 43,
+   "minutes_played": 134.1
+  },
+  {
+   "day": "2026-04-27",
+   "weekday_number": 2,
+   "plays": 87,
+   "full_plays": 72,
+   "minutes_played": 218.8
+  },
+  {
+   "day": "2026-04-28",
+   "weekday_number": 3,
+   "plays": 152,
+   "full_plays": 122,
+   "minutes_played": 377.8
+  },
+  {
+   "day": "2026-04-29",
+   "weekday_number": 4,
+   "plays": 62,
+   "full_plays": 47,
+   "minutes_played": 127.2
+  },
+  {
+   "day": "2026-04-30",
+   "weekday_number": 5,
+   "plays": 79,
+   "full_plays": 62,
+   "minutes_played": 197.0
+  },
+  {
+   "day": "2026-05-01",
+   "weekday_number": 6,
+   "plays": 55,
+   "full_plays": 21,
+   "minutes_played": 49.3
+  },
+  {
+   "day": "2026-05-02",
+   "weekday_number": 7,
+   "plays": 120,
+   "full_plays": 90,
+   "minutes_played": 246.1
+  },
+  {
+   "day": "2026-05-03",
+   "weekday_number": 1,
+   "plays": 73,
+   "full_plays": 29,
+   "minutes_played": 77.4
+  },
+  {
+   "day": "2026-05-04",
+   "weekday_number": 2,
+   "plays": 242,
+   "full_plays": 61,
+   "minutes_played": 194.7
+  },
+  {
+   "day": "2026-05-05",
+   "weekday_number": 3,
+   "plays": 19,
+   "full_plays": 10,
+   "minutes_played": 41.4
+  },
+  {
+   "day": "2026-05-06",
+   "weekday_number": 4,
+   "plays": 66,
+   "full_plays": 23,
+   "minutes_played": 72.5
+  },
+  {
+   "day": "2026-05-07",
+   "weekday_number": 5,
+   "plays": 44,
+   "full_plays": 24,
+   "minutes_played": 74.8
+  },
+  {
+   "day": "2026-05-08",
+   "weekday_number": 6,
+   "plays": 29,
+   "full_plays": 19,
+   "minutes_played": 44.0
+  },
+  {
+   "day": "2026-05-09",
+   "weekday_number": 7,
+   "plays": 27,
+   "full_plays": 20,
+   "minutes_played": 49.2
+  },
+  {
+   "day": "2026-05-10",
+   "weekday_number": 1,
+   "plays": 78,
+   "full_plays": 56,
+   "minutes_played": 156.4
+  },
+  {
+   "day": "2026-05-11",
+   "weekday_number": 2,
+   "plays": 46,
+   "full_plays": 17,
+   "minutes_played": 63.9
+  },
+  {
+   "day": "2026-05-12",
+   "weekday_number": 3,
+   "plays": 10,
+   "full_plays": 2,
+   "minutes_played": 8.4
+  },
+  {
+   "day": "2026-05-13",
+   "weekday_number": 4,
+   "plays": 20,
+   "full_plays": 13,
+   "minutes_played": 38.6
+  },
+  {
+   "day": "2026-05-14",
+   "weekday_number": 5,
+   "plays": 72,
+   "full_plays": 42,
+   "minutes_played": 114.3
+  },
+  {
+   "day": "2026-05-15",
+   "weekday_number": 6,
+   "plays": 108,
+   "full_plays": 81,
+   "minutes_played": 261.8
+  },
+  {
+   "day": "2026-05-16",
+   "weekday_number": 7,
+   "plays": 217,
+   "full_plays": 104,
+   "minutes_played": 347.4
+  },
+  {
+   "day": "2026-05-17",
+   "weekday_number": 1,
+   "plays": 37,
+   "full_plays": 17,
+   "minutes_played": 47.8
+  },
+  {
+   "day": "2026-05-18",
+   "weekday_number": 2,
+   "plays": 90,
+   "full_plays": 64,
+   "minutes_played": 183.3
+  },
+  {
+   "day": "2026-05-19",
+   "weekday_number": 3,
+   "plays": 60,
+   "full_plays": 34,
+   "minutes_played": 94.0
+  },
+  {
+   "day": "2026-05-20",
+   "weekday_number": 4,
+   "plays": 39,
+   "full_plays": 19,
+   "minutes_played": 59.8
+  },
+  {
+   "day": "2026-05-21",
+   "weekday_number": 5,
+   "plays": 99,
+   "full_plays": 68,
+   "minutes_played": 226.6
+  },
+  {
+   "day": "2026-05-22",
+   "weekday_number": 6,
+   "plays": 56,
+   "full_plays": 42,
+   "minutes_played": 129.7
+  },
+  {
+   "day": "2026-05-23",
+   "weekday_number": 7,
+   "plays": 139,
+   "full_plays": 68,
+   "minutes_played": 193.2
+  },
+  {
+   "day": "2026-05-24",
+   "weekday_number": 1,
+   "plays": 133,
+   "full_plays": 43,
+   "minutes_played": 105.8
+  },
+  {
+   "day": "2026-05-25",
+   "weekday_number": 2,
+   "plays": 48,
+   "full_plays": 32,
+   "minutes_played": 116.7
+  },
+  {
+   "day": "2026-05-26",
+   "weekday_number": 3,
+   "plays": 83,
+   "full_plays": 45,
+   "minutes_played": 136.1
+  },
+  {
+   "day": "2026-05-27",
+   "weekday_number": 4,
+   "plays": 77,
+   "full_plays": 65,
+   "minutes_played": 199.1
+  },
+  {
+   "day": "2026-05-28",
+   "weekday_number": 5,
+   "plays": 99,
+   "full_plays": 82,
+   "minutes_played": 241.1
+  },
+  {
+   "day": "2026-05-29",
+   "weekday_number": 6,
+   "plays": 132,
+   "full_plays": 72,
+   "minutes_played": 227.9
+  },
+  {
+   "day": "2026-05-30",
+   "weekday_number": 7,
+   "plays": 82,
+   "full_plays": 67,
+   "minutes_played": 213.4
+  },
+  {
+   "day": "2026-05-31",
+   "weekday_number": 1,
+   "plays": 20,
+   "full_plays": 8,
+   "minutes_played": 26.8
+  },
+  {
+   "day": "2026-06-01",
+   "weekday_number": 2,
+   "plays": 46,
+   "full_plays": 25,
+   "minutes_played": 88.5
+  },
+  {
+   "day": "2026-06-02",
+   "weekday_number": 3,
+   "plays": 59,
+   "full_plays": 34,
+   "minutes_played": 106.3
+  },
+  {
+   "day": "2026-06-03",
+   "weekday_number": 4,
+   "plays": 47,
+   "full_plays": 22,
+   "minutes_played": 75.1
+  },
+  {
+   "day": "2026-06-04",
+   "weekday_number": 5,
+   "plays": 59,
+   "full_plays": 28,
+   "minutes_played": 111.7
+  },
+  {
+   "day": "2026-06-05",
+   "weekday_number": 6,
+   "plays": 163,
+   "full_plays": 35,
+   "minutes_played": 133.5
+  },
+  {
+   "day": "2026-06-06",
+   "weekday_number": 7,
+   "plays": 139,
+   "full_plays": 101,
+   "minutes_played": 319.5
+  },
+  {
+   "day": "2026-06-07",
+   "weekday_number": 1,
+   "plays": 47,
+   "full_plays": 39,
+   "minutes_played": 117.0
+  },
+  {
+   "day": "2026-06-08",
+   "weekday_number": 2,
+   "plays": 63,
+   "full_plays": 36,
+   "minutes_played": 125.2
+  },
+  {
+   "day": "2026-06-09",
+   "weekday_number": 3,
+   "plays": 48,
+   "full_plays": 28,
+   "minutes_played": 88.5
+  },
+  {
+   "day": "2026-06-10",
+   "weekday_number": 4,
+   "plays": 117,
+   "full_plays": 46,
+   "minutes_played": 144.5
+  },
+  {
+   "day": "2026-06-11",
+   "weekday_number": 5,
+   "plays": 125,
+   "full_plays": 51,
+   "minutes_played": 180.4
+  },
+  {
+   "day": "2026-06-12",
+   "weekday_number": 6,
+   "plays": 78,
+   "full_plays": 37,
+   "minutes_played": 127.7
+  },
+  {
+   "day": "2026-06-13",
+   "weekday_number": 7,
+   "plays": 44,
+   "full_plays": 34,
+   "minutes_played": 134.1
+  },
+  {
+   "day": "2026-06-14",
+   "weekday_number": 1,
+   "plays": 145,
+   "full_plays": 11,
+   "minutes_played": 31.2
+  },
+  {
+   "day": "2026-06-15",
+   "weekday_number": 2,
+   "plays": 35,
+   "full_plays": 22,
+   "minutes_played": 68.4
+  },
+  {
+   "day": "2026-06-16",
+   "weekday_number": 3,
+   "plays": 10,
+   "full_plays": 6,
+   "minutes_played": 16.0
+  },
+  {
+   "day": "2026-06-17",
+   "weekday_number": 4,
+   "plays": 80,
+   "full_plays": 51,
+   "minutes_played": 158.8
+  },
+  {
+   "day": "2026-06-18",
+   "weekday_number": 5,
+   "plays": 68,
+   "full_plays": 35,
+   "minutes_played": 103.8
+  },
+  {
+   "day": "2026-06-19",
+   "weekday_number": 6,
+   "plays": 57,
+   "full_plays": 43,
+   "minutes_played": 104.4
+  },
+  {
+   "day": "2026-06-20",
+   "weekday_number": 7,
+   "plays": 87,
+   "full_plays": 58,
+   "minutes_played": 186.0
+  },
+  {
+   "day": "2026-06-21",
+   "weekday_number": 1,
+   "plays": 40,
+   "full_plays": 10,
+   "minutes_played": 23.0
+  },
+  {
+   "day": "2026-06-22",
+   "weekday_number": 2,
+   "plays": 60,
+   "full_plays": 38,
+   "minutes_played": 117.0
+  },
+  {
+   "day": "2026-06-23",
+   "weekday_number": 3,
+   "plays": 54,
+   "full_plays": 22,
+   "minutes_played": 57.5
+  },
+  {
+   "day": "2026-06-24",
+   "weekday_number": 4,
+   "plays": 63,
+   "full_plays": 38,
+   "minutes_played": 140.0
+  },
+  {
+   "day": "2026-06-25",
+   "weekday_number": 5,
+   "plays": 16,
+   "full_plays": 14,
+   "minutes_played": 36.6
+  },
+  {
+   "day": "2026-06-26",
+   "weekday_number": 6,
+   "plays": 64,
+   "full_plays": 53,
+   "minutes_played": 170.7
+  },
+  {
+   "day": "2026-06-27",
+   "weekday_number": 7,
+   "plays": 143,
+   "full_plays": 117,
+   "minutes_played": 388.2
+  },
+  {
+   "day": "2026-06-28",
+   "weekday_number": 1,
+   "plays": 59,
+   "full_plays": 42,
+   "minutes_played": 158.0
+  },
+  {
+   "day": "2026-06-29",
+   "weekday_number": 2,
+   "plays": 8,
+   "full_plays": 6,
+   "minutes_played": 23.6
+  },
+  {
+   "day": "2026-06-30",
+   "weekday_number": 3,
+   "plays": 107,
+   "full_plays": 70,
+   "minutes_played": 237.6
+  },
+  {
+   "day": "2026-07-01",
+   "weekday_number": 4,
+   "plays": 46,
+   "full_plays": 22,
+   "minutes_played": 73.5
+  },
+  {
+   "day": "2026-07-02",
+   "weekday_number": 5,
+   "plays": 70,
+   "full_plays": 42,
+   "minutes_played": 127.9
+  },
+  {
+   "day": "2026-07-03",
+   "weekday_number": 6,
+   "plays": 119,
+   "full_plays": 89,
+   "minutes_played": 292.7
+  },
+  {
+   "day": "2026-07-04",
+   "weekday_number": 7,
+   "plays": 150,
+   "full_plays": 73,
+   "minutes_played": 240.4
+  },
+  {
+   "day": "2026-07-05",
+   "weekday_number": 1,
+   "plays": 116,
+   "full_plays": 79,
+   "minutes_played": 251.4
+  },
+  {
+   "day": "2026-07-06",
+   "weekday_number": 2,
+   "plays": 30,
+   "full_plays": 21,
+   "minutes_played": 67.0
+  },
+  {
+   "day": "2026-07-07",
+   "weekday_number": 3,
+   "plays": 11,
+   "full_plays": 10,
+   "minutes_played": 48.7
+  },
+  {
+   "day": "2026-07-08",
+   "weekday_number": 4,
+   "plays": 32,
+   "full_plays": 18,
+   "minutes_played": 70.2
+  },
+  {
+   "day": "2026-07-09",
+   "weekday_number": 5,
+   "plays": 37,
+   "full_plays": 23,
+   "minutes_played": 87.2
+  },
+  {
+   "day": "2026-07-10",
+   "weekday_number": 6,
+   "plays": 44,
+   "full_plays": 29,
+   "minutes_played": 90.2
+  },
+  {
+   "day": "2026-07-11",
+   "weekday_number": 7,
+   "plays": 39,
+   "full_plays": 32,
+   "minutes_played": 114.8
+  },
+  {
+   "day": "2026-07-12",
+   "weekday_number": 1,
+   "plays": 52,
+   "full_plays": 40,
+   "minutes_played": 102.2
+  },
+  {
+   "day": "2026-07-13",
+   "weekday_number": 2,
+   "plays": 24,
+   "full_plays": 19,
+   "minutes_played": 54.6
+  },
+  {
+   "day": "2026-07-14",
+   "weekday_number": 3,
+   "plays": 46,
+   "full_plays": 22,
+   "minutes_played": 78.9
+  },
+  {
+   "day": "2026-07-15",
+   "weekday_number": 4,
+   "plays": 118,
+   "full_plays": 55,
+   "minutes_played": 175.9
+  },
+  {
+   "day": "2026-07-16",
+   "weekday_number": 5,
+   "plays": 106,
+   "full_plays": 42,
+   "minutes_played": 169.8
+  },
+  {
+   "day": "2026-07-17",
+   "weekday_number": 6,
+   "plays": 102,
+   "full_plays": 63,
+   "minutes_played": 218.6
+  },
+  {
+   "day": "2026-07-18",
+   "weekday_number": 7,
+   "plays": 40,
+   "full_plays": 27,
+   "minutes_played": 83.1
+  },
+  {
+   "day": "2026-07-19",
+   "weekday_number": 1,
+   "plays": 93,
+   "full_plays": 65,
+   "minutes_played": 197.4
+  },
+  {
+   "day": "2026-07-20",
+   "weekday_number": 2,
+   "plays": 13,
+   "full_plays": 7,
+   "minutes_played": 12.6
+  },
+  {
+   "day": "2026-07-21",
+   "weekday_number": 3,
+   "plays": 34,
+   "full_plays": 22,
+   "minutes_played": 56.3
+  },
+  {
+   "day": "2026-07-22",
+   "weekday_number": 4,
+   "plays": 70,
+   "full_plays": 38,
+   "minutes_played": 104.5
+  },
+  {
+   "day": "2026-07-23",
+   "weekday_number": 5,
+   "plays": 85,
+   "full_plays": 29,
+   "minutes_played": 98.6
+  },
+  {
+   "day": "2026-07-24",
+   "weekday_number": 6,
+   "plays": 106,
+   "full_plays": 44,
+   "minutes_played": 134.1
+  },
+  {
+   "day": "2026-07-25",
+   "weekday_number": 7,
+   "plays": 77,
+   "full_plays": 21,
+   "minutes_played": 63.9
+  },
+  {
+   "day": "2026-07-26",
+   "weekday_number": 1,
+   "plays": 130,
+   "full_plays": 69,
+   "minutes_played": 227.6
+  },
+  {
+   "day": "2026-07-27",
+   "weekday_number": 2,
+   "plays": 31,
+   "full_plays": 9,
+   "minutes_played": 19.1
+  },
+  {
+   "day": "2026-07-28",
+   "weekday_number": 3,
+   "plays": 40,
+   "full_plays": 12,
+   "minutes_played": 38.3
+  },
+  {
+   "day": "2026-07-29",
+   "weekday_number": 4,
+   "plays": 36,
+   "full_plays": 19,
+   "minutes_played": 63.3
+  },
+  {
+   "day": "2026-07-30",
+   "weekday_number": 5,
+   "plays": 16,
+   "full_plays": 11,
+   "minutes_played": 33.9
+  },
+  {
+   "day": "2026-07-31",
+   "weekday_number": 6,
+   "plays": 95,
+   "full_plays": 73,
+   "minutes_played": 236.0
+  },
+  {
+   "day": "2026-08-01",
+   "weekday_number": 7,
+   "plays": 111,
+   "full_plays": 94,
+   "minutes_played": 315.0
+  },
+  {
+   "day": "2026-08-02",
+   "weekday_number": 1,
+   "plays": 12,
+   "full_plays": 5,
+   "minutes_played": 5.6
+  },
+  {
+   "day": "2026-08-03",
+   "weekday_number": 2,
+   "plays": 58,
+   "full_plays": 38,
+   "minutes_played": 144.5
+  },
+  {
+   "day": "2026-08-04",
+   "weekday_number": 3,
+   "plays": 21,
+   "full_plays": 11,
+   "minutes_played": 22.5
+  },
+  {
+   "day": "2026-08-05",
+   "weekday_number": 4,
+   "plays": 50,
+   "full_plays": 37,
+   "minutes_played": 159.7
+  },
+  {
+   "day": "2026-08-06",
+   "weekday_number": 5,
+   "plays": 26,
+   "full_plays": 21,
+   "minutes_played": 63.7
+  },
+  {
+   "day": "2026-08-07",
+   "weekday_number": 6,
+   "plays": 34,
+   "full_plays": 27,
+   "minutes_played": 94.7
+  },
+  {
+   "day": "2026-08-08",
+   "weekday_number": 7,
+   "plays": 211,
+   "full_plays": 199,
+   "minutes_played": 697.8
+  },
+  {
+   "day": "2026-08-09",
+   "weekday_number": 1,
+   "plays": 49,
+   "full_plays": 37,
+   "minutes_played": 116.5
+  },
+  {
+   "day": "2026-08-10",
+   "weekday_number": 2,
+   "plays": 83,
+   "full_plays": 55,
+   "minutes_played": 186.3
+  },
+  {
+   "day": "2026-08-11",
+   "weekday_number": 3,
+   "plays": 89,
+   "full_plays": 65,
+   "minutes_played": 207.8
+  },
+  {
+   "day": "2026-08-12",
+   "weekday_number": 4,
+   "plays": 72,
+   "full_plays": 36,
+   "minutes_played": 121.6
+  },
+  {
+   "day": "2026-08-13",
+   "weekday_number": 5,
+   "plays": 57,
+   "full_plays": 33,
+   "minutes_played": 96.7
+  },
+  {
+   "day": "2026-08-14",
+   "weekday_number": 6,
+   "plays": 42,
+   "full_plays": 18,
+   "minutes_played": 48.0
+  },
+  {
+   "day": "2026-08-15",
+   "weekday_number": 7,
+   "plays": 87,
+   "full_plays": 69,
+   "minutes_played": 272.6
+  },
+  {
+   "day": "2026-08-16",
+   "weekday_number": 1,
+   "plays": 9,
+   "full_plays": 3,
+   "minutes_played": 2.5
+  },
+  {
+   "day": "2026-08-17",
+   "weekday_number": 2,
+   "plays": 77,
+   "full_plays": 55,
+   "minutes_played": 163.7
+  },
+  {
+   "day": "2026-08-18",
+   "weekday_number": 3,
+   "plays": 45,
+   "full_plays": 36,
+   "minutes_played": 96.9
+  },
+  {
+   "day": "2026-08-19",
+   "weekday_number": 4,
+   "plays": 50,
+   "full_plays": 25,
+   "minutes_played": 61.8
+  },
+  {
+   "day": "2026-08-20",
+   "weekday_number": 5,
+   "plays": 158,
+   "full_plays": 61,
+   "minutes_played": 226.1
+  },
+  {
+   "day": "2026-08-21",
+   "weekday_number": 6,
+   "plays": 148,
+   "full_plays": 128,
+   "minutes_played": 398.2
+  },
+  {
+   "day": "2026-08-22",
+   "weekday_number": 7,
+   "plays": 28,
+   "full_plays": 25,
+   "minutes_played": 86.4
+  },
+  {
+   "day": "2026-08-23",
+   "weekday_number": 1,
+   "plays": 84,
+   "full_plays": 79,
+   "minutes_played": 240.2
+  },
+  {
+   "day": "2026-08-24",
+   "weekday_number": 2,
+   "plays": 55,
+   "full_plays": 35,
+   "minutes_played": 140.3
+  },
+  {
+   "day": "2026-08-25",
+   "weekday_number": 3,
+   "plays": 38,
+   "full_plays": 28,
+   "minutes_played": 86.1
+  },
+  {
+   "day": "2026-08-26",
+   "weekday_number": 4,
+   "plays": 101,
+   "full_plays": 64,
+   "minutes_played": 215.2
+  },
+  {
+   "day": "2026-08-27",
+   "weekday_number": 5,
+   "plays": 181,
+   "full_plays": 177,
+   "minutes_played": 568.6
+  },
+  {
+   "day": "2026-08-28",
+   "weekday_number": 6,
+   "plays": 48,
+   "full_plays": 38,
+   "minutes_played": 123.3
+  },
+  {
+   "day": "2026-08-29",
+   "weekday_number": 7,
+   "plays": 4,
+   "full_plays": 0,
+   "minutes_played": 0.0
+  },
+  {
+   "day": "2026-08-30",
+   "weekday_number": 1,
+   "plays": 18,
+   "full_plays": 5,
+   "minutes_played": 14.9
+  },
+  {
+   "day": "2026-08-31",
+   "weekday_number": 2,
+   "plays": 28,
+   "full_plays": 20,
+   "minutes_played": 58.9
+  },
+  {
+   "day": "2026-09-01",
+   "weekday_number": 3,
+   "plays": 63,
+   "full_plays": 48,
+   "minutes_played": 155.2
+  },
+  {
+   "day": "2026-09-02",
+   "weekday_number": 4,
+   "plays": 58,
+   "full_plays": 45,
+   "minutes_played": 144.6
+  },
+  {
+   "day": "2026-09-03",
+   "weekday_number": 5,
+   "plays": 95,
+   "full_plays": 70,
+   "minutes_played": 231.9
+  },
+  {
+   "day": "2026-09-04",
+   "weekday_number": 6,
+   "plays": 43,
+   "full_plays": 35,
+   "minutes_played": 86.2
+  },
+  {
+   "day": "2026-09-05",
+   "weekday_number": 7,
+   "plays": 75,
+   "full_plays": 48,
+   "minutes_played": 137.0
+  },
+  {
+   "day": "2026-09-06",
+   "weekday_number": 1,
+   "plays": 76,
+   "full_plays": 60,
+   "minutes_played": 183.0
+  },
+  {
+   "day": "2026-09-07",
+   "weekday_number": 2,
+   "plays": 53,
+   "full_plays": 50,
+   "minutes_played": 170.6
+  },
+  {
+   "day": "2026-09-08",
+   "weekday_number": 3,
+   "plays": 40,
+   "full_plays": 25,
+   "minutes_played": 68.3
+  },
+  {
+   "day": "2026-09-09",
+   "weekday_number": 4,
+   "plays": 9,
+   "full_plays": 4,
+   "minutes_played": 4.5
+  },
+  {
+   "day": "2026-09-10",
+   "weekday_number": 5,
+   "plays": 13,
+   "full_plays": 9,
+   "minutes_played": 15.0
+  },
+  {
+   "day": "2026-09-11",
+   "weekday_number": 6,
+   "plays": 54,
+   "full_plays": 36,
+   "minutes_played": 114.2
+  },
+  {
+   "day": "2026-09-12",
+   "weekday_number": 7,
+   "plays": 35,
+   "full_plays": 20,
+   "minutes_played": 55.0
+  },
+  {
+   "day": "2026-09-13",
+   "weekday_number": 1,
+   "plays": 22,
+   "full_plays": 12,
+   "minutes_played": 33.8
+  },
+  {
+   "day": "2026-09-14",
+   "weekday_number": 2,
+   "plays": 9,
+   "full_plays": 2,
+   "minutes_played": 1.6
+  },
+  {
+   "day": "2026-09-15",
+   "weekday_number": 3,
+   "plays": 33,
+   "full_plays": 17,
+   "minutes_played": 53.1
+  },
+  {
+   "day": "2026-09-16",
+   "weekday_number": 4,
+   "plays": 91,
+   "full_plays": 73,
+   "minutes_played": 219.1
+  },
+  {
+   "day": "2026-09-17",
+   "weekday_number": 5,
+   "plays": 67,
+   "full_plays": 49,
+   "minutes_played": 162.3
+  },
+  {
+   "day": "2026-09-18",
+   "weekday_number": 6,
+   "plays": 35,
+   "full_plays": 28,
+   "minutes_played": 78.9
+  },
+  {
+   "day": "2026-09-19",
+   "weekday_number": 7,
+   "plays": 90,
+   "full_plays": 46,
+   "minutes_played": 182.7
+  },
+  {
+   "day": "2026-09-20",
+   "weekday_number": 1,
+   "plays": 35,
+   "full_plays": 20,
+   "minutes_played": 55.3
+  },
+  {
+   "day": "2026-09-21",
+   "weekday_number": 2,
+   "plays": 41,
+   "full_plays": 25,
+   "minutes_played": 70.9
+  },
+  {
+   "day": "2026-09-22",
+   "weekday_number": 3,
+   "plays": 76,
+   "full_plays": 74,
+   "minutes_played": 224.5
+  },
+  {
+   "day": "2026-09-23",
+   "weekday_number": 4,
+   "plays": 31,
+   "full_plays": 28,
+   "minutes_played": 98.3
+  },
+  {
+   "day": "2026-09-24",
+   "weekday_number": 5,
+   "plays": 35,
+   "full_plays": 27,
+   "minutes_played": 90.8
+  },
+  {
+   "day": "2026-09-25",
+   "weekday_number": 6,
+   "plays": 50,
+   "full_plays": 36,
+   "minutes_played": 104.9
+  },
+  {
+   "day": "2026-09-26",
+   "weekday_number": 7,
+   "plays": 264,
+   "full_plays": 223,
+   "minutes_played": 705.7
+  },
+  {
+   "day": "2026-09-27",
+   "weekday_number": 1,
+   "plays": 32,
+   "full_plays": 22,
+   "minutes_played": 79.8
+  },
+  {
+   "day": "2026-09-28",
+   "weekday_number": 2,
+   "plays": 79,
+   "full_plays": 53,
+   "minutes_played": 152.8
+  },
+  {
+   "day": "2026-09-29",
+   "weekday_number": 3,
+   "plays": 26,
+   "full_plays": 16,
+   "minutes_played": 55.8
+  },
+  {
+   "day": "2026-09-30",
+   "weekday_number": 4,
+   "plays": 57,
+   "full_plays": 26,
+   "minutes_played": 85.1
+  },
+  {
+   "day": "2026-10-01",
+   "weekday_number": 5,
+   "plays": 52,
+   "full_plays": 31,
+   "minutes_played": 88.5
+  },
+  {
+   "day": "2026-10-02",
+   "weekday_number": 6,
+   "plays": 41,
+   "full_plays": 22,
+   "minutes_played": 64.4
+  },
+  {
+   "day": "2026-10-03",
+   "weekday_number": 7,
+   "plays": 21,
+   "full_plays": 13,
+   "minutes_played": 30.3
+  },
+  {
+   "day": "2026-10-04",
+   "weekday_number": 1,
+   "plays": 51,
+   "full_plays": 36,
+   "minutes_played": 112.0
+  },
+  {
+   "day": "2026-10-05",
+   "weekday_number": 2,
+   "plays": 75,
+   "full_plays": 48,
+   "minutes_played": 152.8
+  },
+  {
+   "day": "2026-10-06",
+   "weekday_number": 3,
+   "plays": 116,
+   "full_plays": 79,
+   "minutes_played": 255.3
+  },
+  {
+   "day": "2026-10-07",
+   "weekday_number": 4,
+   "plays": 112,
+   "full_plays": 92,
+   "minutes_played": 300.4
+  },
+  {
+   "day": "2026-10-08",
+   "weekday_number": 5,
+   "plays": 128,
+   "full_plays": 118,
+   "minutes_played": 388.3
+  },
+  {
+   "day": "2026-10-09",
+   "weekday_number": 6,
+   "plays": 99,
+   "full_plays": 98,
+   "minutes_played": 298.3
+  },
+  {
+   "day": "2026-10-10",
+   "weekday_number": 7,
+   "plays": 42,
+   "full_plays": 8,
+   "minutes_played": 21.2
+  },
+  {
+   "day": "2026-10-11",
+   "weekday_number": 1,
+   "plays": 10,
+   "full_plays": 9,
+   "minutes_played": 22.9
+  },
+  {
+   "day": "2026-10-12",
+   "weekday_number": 2,
+   "plays": 41,
+   "full_plays": 14,
+   "minutes_played": 51.7
+  },
+  {
+   "day": "2026-10-13",
+   "weekday_number": 3,
+   "plays": 37,
+   "full_plays": 28,
+   "minutes_played": 84.5
+  },
+  {
+   "day": "2026-10-14",
+   "weekday_number": 4,
+   "plays": 32,
+   "full_plays": 26,
+   "minutes_played": 92.2
+  },
+  {
+   "day": "2026-10-15",
+   "weekday_number": 5,
+   "plays": 14,
+   "full_plays": 8,
+   "minutes_played": 18.8
+  },
+  {
+   "day": "2026-10-16",
+   "weekday_number": 6,
+   "plays": 93,
+   "full_plays": 62,
+   "minutes_played": 194.9
+  },
+  {
+   "day": "2026-10-17",
+   "weekday_number": 7,
+   "plays": 10,
+   "full_plays": 2,
+   "minutes_played": 4.7
+  },
+  {
+   "day": "2026-10-18",
+   "weekday_number": 1,
+   "plays": 114,
+   "full_plays": 86,
+   "minutes_played": 294.9
+  },
+  {
+   "day": "2026-10-19",
+   "weekday_number": 2,
+   "plays": 27,
+   "full_plays": 16,
+   "minutes_played": 41.0
+  },
+  {
+   "day": "2026-10-20",
+   "weekday_number": 3,
+   "plays": 68,
+   "full_plays": 57,
+   "minutes_played": 172.3
+  },
+  {
+   "day": "2026-10-21",
+   "weekday_number": 4,
+   "plays": 156,
+   "full_plays": 116,
+   "minutes_played": 381.2
+  },
+  {
+   "day": "2026-10-22",
+   "weekday_number": 5,
+   "plays": 56,
+   "full_plays": 43,
+   "minutes_played": 129.7
+  },
+  {
+   "day": "2026-10-23",
+   "weekday_number": 6,
+   "plays": 92,
+   "full_plays": 57,
+   "minutes_played": 200.5
+  },
+  {
+   "day": "2026-10-24",
+   "weekday_number": 7,
+   "plays": 14,
+   "full_plays": 6,
+   "minutes_played": 23.1
+  },
+  {
+   "day": "2026-10-25",
+   "weekday_number": 1,
+   "plays": 83,
+   "full_plays": 49,
+   "minutes_played": 167.6
+  },
+  {
+   "day": "2026-10-26",
+   "weekday_number": 2,
+   "plays": 4,
+   "full_plays": 0,
+   "minutes_played": 0.8
+  },
+  {
+   "day": "2026-10-27",
+   "weekday_number": 3,
+   "plays": 29,
+   "full_plays": 13,
+   "minutes_played": 43.4
+  },
+  {
+   "day": "2026-10-28",
+   "weekday_number": 4,
+   "plays": 14,
+   "full_plays": 11,
+   "minutes_played": 25.1
+  },
+  {
+   "day": "2026-10-29",
+   "weekday_number": 5,
+   "plays": 69,
+   "full_plays": 39,
+   "minutes_played": 127.9
+  },
+  {
+   "day": "2026-10-30",
+   "weekday_number": 6,
+   "plays": 4,
+   "full_plays": 4,
+   "minutes_played": 8.4
+  },
+  {
+   "day": "2026-10-31",
+   "weekday_number": 7,
+   "plays": 38,
+   "full_plays": 31,
+   "minutes_played": 94.9
+  },
+  {
+   "day": "2026-11-01",
+   "weekday_number": 1,
+   "plays": 28,
+   "full_plays": 15,
+   "minutes_played": 46.9
+  },
+  {
+   "day": "2026-11-02",
+   "weekday_number": 2,
+   "plays": 18,
+   "full_plays": 15,
+   "minutes_played": 43.3
+  },
+  {
+   "day": "2026-11-03",
+   "weekday_number": 3,
+   "plays": 40,
+   "full_plays": 17,
+   "minutes_played": 46.9
+  },
+  {
+   "day": "2026-11-04",
+   "weekday_number": 4,
+   "plays": 64,
+   "full_plays": 34,
+   "minutes_played": 95.1
+  },
+  {
+   "day": "2026-11-05",
+   "weekday_number": 5,
+   "plays": 90,
+   "full_plays": 47,
+   "minutes_played": 148.5
+  },
+  {
+   "day": "2026-11-06",
+   "weekday_number": 6,
+   "plays": 51,
+   "full_plays": 34,
+   "minutes_played": 102.2
+  },
+  {
+   "day": "2026-11-07",
+   "weekday_number": 7,
+   "plays": 31,
+   "full_plays": 29,
+   "minutes_played": 80.5
+  },
+  {
+   "day": "2026-11-08",
+   "weekday_number": 1,
+   "plays": 6,
+   "full_plays": 1,
+   "minutes_played": 1.8
+  },
+  {
+   "day": "2026-11-09",
+   "weekday_number": 2,
+   "plays": 17,
+   "full_plays": 13,
+   "minutes_played": 39.8
+  },
+  {
+   "day": "2026-11-10",
+   "weekday_number": 3,
+   "plays": 77,
+   "full_plays": 33,
+   "minutes_played": 95.1
+  },
+  {
+   "day": "2026-11-11",
+   "weekday_number": 4,
+   "plays": 1,
+   "full_plays": 1,
+   "minutes_played": 1.5
+  },
+  {
+   "day": "2026-11-12",
+   "weekday_number": 5,
+   "plays": 64,
+   "full_plays": 41,
+   "minutes_played": 140.9
+  },
+  {
+   "day": "2026-11-13",
+   "weekday_number": 6,
+   "plays": 8,
+   "full_plays": 5,
+   "minutes_played": 19.5
+  },
+  {
+   "day": "2026-11-14",
+   "weekday_number": 7,
+   "plays": 58,
+   "full_plays": 58,
+   "minutes_played": 176.6
+  },
+  {
+   "day": "2026-11-15",
+   "weekday_number": 1,
+   "plays": 16,
+   "full_plays": 5,
+   "minutes_played": 24.9
+  },
+  {
+   "day": "2026-11-16",
+   "weekday_number": 2,
+   "plays": 62,
+   "full_plays": 46,
+   "minutes_played": 139.2
+  },
+  {
+   "day": "2026-11-17",
+   "weekday_number": 3,
+   "plays": 47,
+   "full_plays": 10,
+   "minutes_played": 34.8
+  },
+  {
+   "day": "2026-11-18",
+   "weekday_number": 4,
+   "plays": 84,
+   "full_plays": 50,
+   "minutes_played": 156.8
+  },
+  {
+   "day": "2026-11-19",
+   "weekday_number": 5,
+   "plays": 83,
+   "full_plays": 25,
+   "minutes_played": 82.8
+  },
+  {
+   "day": "2026-11-20",
+   "weekday_number": 6,
+   "plays": 119,
+   "full_plays": 87,
+   "minutes_played": 259.5
+  },
+  {
+   "day": "2026-11-21",
+   "weekday_number": 7,
+   "plays": 21,
+   "full_plays": 13,
+   "minutes_played": 38.8
+  },
+  {
+   "day": "2026-11-22",
+   "weekday_number": 1,
+   "plays": 63,
+   "full_plays": 20,
+   "minutes_played": 63.3
+  },
+  {
+   "day": "2026-11-23",
+   "weekday_number": 2,
+   "plays": 13,
+   "full_plays": 9,
+   "minutes_played": 23.7
+  },
+  {
+   "day": "2026-11-24",
+   "weekday_number": 3,
+   "plays": 87,
+   "full_plays": 40,
+   "minutes_played": 110.3
+  },
+  {
+   "day": "2026-11-25",
+   "weekday_number": 4,
+   "plays": 37,
+   "full_plays": 12,
+   "minutes_played": 37.0
+  }
+ ],
+ "heatmap": [
+  {
+   "weekday_number": 1,
+   "hour": 0,
+   "plays": 182,
+   "minutes_played": 493.7
+  },
+  {
+   "weekday_number": 1,
+   "hour": 1,
+   "plays": 394,
+   "minutes_played": 468.5
+  },
+  {
+   "weekday_number": 1,
+   "hour": 2,
+   "plays": 282,
+   "minutes_played": 311.8
+  },
+  {
+   "weekday_number": 1,
+   "hour": 3,
+   "plays": 19,
+   "minutes_played": 38.5
+  },
+  {
+   "weekday_number": 1,
+   "hour": 4,
+   "plays": 41,
+   "minutes_played": 82.4
+  },
+  {
+   "weekday_number": 1,
+   "hour": 5,
+   "plays": 86,
+   "minutes_played": 165.1
+  },
+  {
+   "weekday_number": 1,
+   "hour": 6,
+   "plays": 134,
+   "minutes_played": 19.3
+  },
+  {
+   "weekday_number": 1,
+   "hour": 7,
+   "plays": 15,
+   "minutes_played": 19.0
+  },
+  {
+   "weekday_number": 1,
+   "hour": 8,
+   "plays": 20,
+   "minutes_played": 51.1
+  },
+  {
+   "weekday_number": 1,
+   "hour": 9,
+   "plays": 57,
+   "minutes_played": 123.0
+  },
+  {
+   "weekday_number": 1,
+   "hour": 10,
+   "plays": 99,
+   "minutes_played": 190.6
+  },
+  {
+   "weekday_number": 1,
+   "hour": 11,
+   "plays": 117,
+   "minutes_played": 224.4
+  },
+  {
+   "weekday_number": 1,
+   "hour": 12,
+   "plays": 143,
+   "minutes_played": 296.9
+  },
+  {
+   "weekday_number": 1,
+   "hour": 13,
+   "plays": 175,
+   "minutes_played": 322.4
+  },
+  {
+   "weekday_number": 1,
+   "hour": 14,
+   "plays": 141,
+   "minutes_played": 229.1
+  },
+  {
+   "weekday_number": 1,
+   "hour": 15,
+   "plays": 158,
+   "minutes_played": 286.6
+  },
+  {
+   "weekday_number": 1,
+   "hour": 16,
+   "plays": 192,
+   "minutes_played": 356.8
+  },
+  {
+   "weekday_number": 1,
+   "hour": 17,
+   "plays": 116,
+   "minutes_played": 236.1
+  },
+  {
+   "weekday_number": 1,
+   "hour": 18,
+   "plays": 115,
+   "minutes_played": 225.5
+  },
+  {
+   "weekday_number": 1,
+   "hour": 19,
+   "plays": 118,
+   "minutes_played": 204.7
+  },
+  {
+   "weekday_number": 1,
+   "hour": 20,
+   "plays": 210,
+   "minutes_played": 227.6
+  },
+  {
+   "weekday_number": 1,
+   "hour": 21,
+   "plays": 121,
+   "minutes_played": 269.9
+  },
+  {
+   "weekday_number": 1,
+   "hour": 22,
+   "plays": 101,
+   "minutes_played": 213.1
+  },
+  {
+   "weekday_number": 1,
+   "hour": 23,
+   "plays": 258,
+   "minutes_played": 221.9
+  },
+  {
+   "weekday_number": 2,
+   "hour": 0,
+   "plays": 220,
+   "minutes_played": 239.8
+  },
+  {
+   "weekday_number": 2,
+   "hour": 1,
+   "plays": 159,
+   "minutes_played": 185.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 2,
+   "plays": 70,
+   "minutes_played": 121.6
+  },
+  {
+   "weekday_number": 2,
+   "hour": 3,
+   "plays": 33,
+   "minutes_played": 57.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 4,
+   "plays": 1,
+   "minutes_played": 0.3
+  },
+  {
+   "weekday_number": 2,
+   "hour": 5,
+   "plays": 2,
+   "minutes_played": 6.5
+  },
+  {
+   "weekday_number": 2,
+   "hour": 6,
+   "plays": 26,
+   "minutes_played": 49.3
+  },
+  {
+   "weekday_number": 2,
+   "hour": 7,
+   "plays": 89,
+   "minutes_played": 198.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 8,
+   "plays": 181,
+   "minutes_played": 277.5
+  },
+  {
+   "weekday_number": 2,
+   "hour": 9,
+   "plays": 95,
+   "minutes_played": 143.8
+  },
+  {
+   "weekday_number": 2,
+   "hour": 10,
+   "plays": 150,
+   "minutes_played": 223.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 11,
+   "plays": 156,
+   "minutes_played": 323.1
+  },
+  {
+   "weekday_number": 2,
+   "hour": 12,
+   "plays": 108,
+   "minutes_played": 199.5
+  },
+  {
+   "weekday_number": 2,
+   "hour": 13,
+   "plays": 182,
+   "minutes_played": 366.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 14,
+   "plays": 373,
+   "minutes_played": 185.3
+  },
+  {
+   "weekday_number": 2,
+   "hour": 15,
+   "plays": 97,
+   "minutes_played": 172.5
+  },
+  {
+   "weekday_number": 2,
+   "hour": 16,
+   "plays": 109,
+   "minutes_played": 261.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 17,
+   "plays": 181,
+   "minutes_played": 230.5
+  },
+  {
+   "weekday_number": 2,
+   "hour": 18,
+   "plays": 135,
+   "minutes_played": 213.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 19,
+   "plays": 149,
+   "minutes_played": 336.2
+  },
+  {
+   "weekday_number": 2,
+   "hour": 20,
+   "plays": 126,
+   "minutes_played": 211.4
+  },
+  {
+   "weekday_number": 2,
+   "hour": 21,
+   "plays": 57,
+   "minutes_played": 119.0
+  },
+  {
+   "weekday_number": 2,
+   "hour": 22,
+   "plays": 176,
+   "minutes_played": 342.9
+  },
+  {
+   "weekday_number": 2,
+   "hour": 23,
+   "plays": 228,
+   "minutes_played": 351.2
+  },
+  {
+   "weekday_number": 3,
+   "hour": 0,
+   "plays": 54,
+   "minutes_played": 107.6
+  },
+  {
+   "weekday_number": 3,
+   "hour": 1,
+   "plays": 50,
+   "minutes_played": 108.8
+  },
+  {
+   "weekday_number": 3,
+   "hour": 2,
+   "plays": 56,
+   "minutes_played": 128.9
+  },
+  {
+   "weekday_number": 3,
+   "hour": 3,
+   "plays": 133,
+   "minutes_played": 63.4
+  },
+  {
+   "weekday_number": 3,
+   "hour": 4,
+   "plays": 9,
+   "minutes_played": 30.9
+  },
+  {
+   "weekday_number": 3,
+   "hour": 5,
+   "plays": 23,
+   "minutes_played": 28.6
+  },
+  {
+   "weekday_number": 3,
+   "hour": 6,
+   "plays": 41,
+   "minutes_played": 98.7
+  },
+  {
+   "weekday_number": 3,
+   "hour": 7,
+   "plays": 153,
+   "minutes_played": 282.5
+  },
+  {
+   "weekday_number": 3,
+   "hour": 8,
+   "plays": 89,
+   "minutes_played": 126.1
+  },
+  {
+   "weekday_number": 3,
+   "hour": 9,
+   "plays": 150,
+   "minutes_played": 242.8
+  },
+  {
+   "weekday_number": 3,
+   "hour": 10,
+   "plays": 98,
+   "minutes_played": 190.0
+  },
+  {
+   "weekday_number": 3,
+   "hour": 11,
+   "plays": 114,
+   "minutes_played": 184.1
+  },
+  {
+   "weekday_number": 3,
+   "hour": 12,
+   "plays": 115,
+   "minutes_played": 212.2
+  },
+  {
+   "weekday_number": 3,
+   "hour": 13,
+   "plays": 118,
+   "minutes_played": 175.7
+  },
+  {
+   "weekday_number": 3,
+   "hour": 14,
+   "plays": 451,
+   "minutes_played": 400.4
+  },
+  {
+   "weekday_number": 3,
+   "hour": 15,
+   "plays": 190,
+   "minutes_played": 312.7
+  },
+  {
+   "weekday_number": 3,
+   "hour": 16,
+   "plays": 190,
+   "minutes_played": 271.1
+  },
+  {
+   "weekday_number": 3,
+   "hour": 17,
+   "plays": 166,
+   "minutes_played": 280.7
+  },
+  {
+   "weekday_number": 3,
+   "hour": 18,
+   "plays": 134,
+   "minutes_played": 267.1
+  },
+  {
+   "weekday_number": 3,
+   "hour": 19,
+   "plays": 159,
+   "minutes_played": 260.7
+  },
+  {
+   "weekday_number": 3,
+   "hour": 20,
+   "plays": 132,
+   "minutes_played": 270.5
+  },
+  {
+   "weekday_number": 3,
+   "hour": 21,
+   "plays": 110,
+   "minutes_played": 187.1
+  },
+  {
+   "weekday_number": 3,
+   "hour": 22,
+   "plays": 181,
+   "minutes_played": 276.9
+  },
+  {
+   "weekday_number": 3,
+   "hour": 23,
+   "plays": 93,
+   "minutes_played": 169.5
+  },
+  {
+   "weekday_number": 4,
+   "hour": 0,
+   "plays": 97,
+   "minutes_played": 148.8
+  },
+  {
+   "weekday_number": 4,
+   "hour": 1,
+   "plays": 56,
+   "minutes_played": 99.3
+  },
+  {
+   "weekday_number": 4,
+   "hour": 2,
+   "plays": 47,
+   "minutes_played": 59.0
+  },
+  {
+   "weekday_number": 4,
+   "hour": 3,
+   "plays": 62,
+   "minutes_played": 97.5
+  },
+  {
+   "weekday_number": 4,
+   "hour": 4,
+   "plays": 6,
+   "minutes_played": 2.4
+  },
+  {
+   "weekday_number": 4,
+   "hour": 5,
+   "plays": 24,
+   "minutes_played": 46.3
+  },
+  {
+   "weekday_number": 4,
+   "hour": 6,
+   "plays": 94,
+   "minutes_played": 177.1
+  },
+  {
+   "weekday_number": 4,
+   "hour": 7,
+   "plays": 191,
+   "minutes_played": 277.2
+  },
+  {
+   "weekday_number": 4,
+   "hour": 8,
+   "plays": 199,
+   "minutes_played": 362.8
+  },
+  {
+   "weekday_number": 4,
+   "hour": 9,
+   "plays": 195,
+   "minutes_played": 326.2
+  },
+  {
+   "weekday_number": 4,
+   "hour": 10,
+   "plays": 184,
+   "minutes_played": 243.8
+  },
+  {
+   "weekday_number": 4,
+   "hour": 11,
+   "plays": 107,
+   "minutes_played": 156.3
+  },
+  {
+   "weekday_number": 4,
+   "hour": 12,
+   "plays": 110,
+   "minutes_played": 188.7
+  },
+  {
+   "weekday_number": 4,
+   "hour": 13,
+   "plays": 150,
+   "minutes_played": 243.5
+  },
+  {
+   "weekday_number": 4,
+   "hour": 14,
+   "plays": 139,
+   "minutes_played": 274.4
+  },
+  {
+   "weekday_number": 4,
+   "hour": 15,
+   "plays": 89,
+   "minutes_played": 180.6
+  },
+  {
+   "weekday_number": 4,
+   "hour": 16,
+   "plays": 153,
+   "minutes_played": 285.5
+  },
+  {
+   "weekday_number": 4,
+   "hour": 17,
+   "plays": 243,
+   "minutes_played": 454.4
+  },
+  {
+   "weekday_number": 4,
+   "hour": 18,
+   "plays": 449,
+   "minutes_played": 480.6
+  },
+  {
+   "weekday_number": 4,
+   "hour": 19,
+   "plays": 200,
+   "minutes_played": 404.8
+  },
+  {
+   "weekday_number": 4,
+   "hour": 20,
+   "plays": 170,
+   "minutes_played": 313.0
+  },
+  {
+   "weekday_number": 4,
+   "hour": 21,
+   "plays": 137,
+   "minutes_played": 247.3
+  },
+  {
+   "weekday_number": 4,
+   "hour": 22,
+   "plays": 108,
+   "minutes_played": 294.4
+  },
+  {
+   "weekday_number": 4,
+   "hour": 23,
+   "plays": 185,
+   "minutes_played": 348.0
+  },
+  {
+   "weekday_number": 5,
+   "hour": 0,
+   "plays": 160,
+   "minutes_played": 304.5
+  },
+  {
+   "weekday_number": 5,
+   "hour": 1,
+   "plays": 84,
+   "minutes_played": 230.7
+  },
+  {
+   "weekday_number": 5,
+   "hour": 2,
+   "plays": 67,
+   "minutes_played": 148.8
+  },
+  {
+   "weekday_number": 5,
+   "hour": 3,
+   "plays": 63,
+   "minutes_played": 180.4
+  },
+  {
+   "weekday_number": 5,
+   "hour": 4,
+   "plays": 54,
+   "minutes_played": 167.2
+  },
+  {
+   "weekday_number": 5,
+   "hour": 5,
+   "plays": 43,
+   "minutes_played": 99.2
+  },
+  {
+   "weekday_number": 5,
+   "hour": 6,
+   "plays": 125,
+   "minutes_played": 245.4
+  },
+  {
+   "weekday_number": 5,
+   "hour": 7,
+   "plays": 134,
+   "minutes_played": 282.3
+  },
+  {
+   "weekday_number": 5,
+   "hour": 8,
+   "plays": 168,
+   "minutes_played": 303.4
+  },
+  {
+   "weekday_number": 5,
+   "hour": 9,
+   "plays": 130,
+   "minutes_played": 252.8
+  },
+  {
+   "weekday_number": 5,
+   "hour": 10,
+   "plays": 87,
+   "minutes_played": 129.1
+  },
+  {
+   "weekday_number": 5,
+   "hour": 11,
+   "plays": 129,
+   "minutes_played": 290.9
+  },
+  {
+   "weekday_number": 5,
+   "hour": 12,
+   "plays": 163,
+   "minutes_played": 331.4
+  },
+  {
+   "weekday_number": 5,
+   "hour": 13,
+   "plays": 263,
+   "minutes_played": 391.3
+  },
+  {
+   "weekday_number": 5,
+   "hour": 14,
+   "plays": 182,
+   "minutes_played": 409.8
+  },
+  {
+   "weekday_number": 5,
+   "hour": 15,
+   "plays": 125,
+   "minutes_played": 257.5
+  },
+  {
+   "weekday_number": 5,
+   "hour": 16,
+   "plays": 180,
+   "minutes_played": 328.8
+  },
+  {
+   "weekday_number": 5,
+   "hour": 17,
+   "plays": 154,
+   "minutes_played": 331.6
+  },
+  {
+   "weekday_number": 5,
+   "hour": 18,
+   "plays": 211,
+   "minutes_played": 351.3
+  },
+  {
+   "weekday_number": 5,
+   "hour": 19,
+   "plays": 265,
+   "minutes_played": 397.5
+  },
+  {
+   "weekday_number": 5,
+   "hour": 20,
+   "plays": 161,
+   "minutes_played": 229.3
+  },
+  {
+   "weekday_number": 5,
+   "hour": 21,
+   "plays": 72,
+   "minutes_played": 136.1
+  },
+  {
+   "weekday_number": 5,
+   "hour": 22,
+   "plays": 175,
+   "minutes_played": 335.4
+  },
+  {
+   "weekday_number": 5,
+   "hour": 23,
+   "plays": 169,
+   "minutes_played": 306.6
+  },
+  {
+   "weekday_number": 6,
+   "hour": 0,
+   "plays": 204,
+   "minutes_played": 360.5
+  },
+  {
+   "weekday_number": 6,
+   "hour": 1,
+   "plays": 88,
+   "minutes_played": 159.3
+  },
+  {
+   "weekday_number": 6,
+   "hour": 2,
+   "plays": 71,
+   "minutes_played": 136.4
+  },
+  {
+   "weekday_number": 6,
+   "hour": 3,
+   "plays": 33,
+   "minutes_played": 67.9
+  },
+  {
+   "weekday_number": 6,
+   "hour": 4,
+   "plays": 37,
+   "minutes_played": 79.7
+  },
+  {
+   "weekday_number": 6,
+   "hour": 5,
+   "plays": 52,
+   "minutes_played": 155.7
+  },
+  {
+   "weekday_number": 6,
+   "hour": 6,
+   "plays": 74,
+   "minutes_played": 198.6
+  },
+  {
+   "weekday_number": 6,
+   "hour": 7,
+   "plays": 140,
+   "minutes_played": 290.1
+  },
+  {
+   "weekday_number": 6,
+   "hour": 8,
+   "plays": 180,
+   "minutes_played": 318.5
+  },
+  {
+   "weekday_number": 6,
+   "hour": 9,
+   "plays": 106,
+   "minutes_played": 221.2
+  },
+  {
+   "weekday_number": 6,
+   "hour": 10,
+   "plays": 185,
+   "minutes_played": 214.1
+  },
+  {
+   "weekday_number": 6,
+   "hour": 11,
+   "plays": 147,
+   "minutes_played": 253.4
+  },
+  {
+   "weekday_number": 6,
+   "hour": 12,
+   "plays": 189,
+   "minutes_played": 288.9
+  },
+  {
+   "weekday_number": 6,
+   "hour": 13,
+   "plays": 206,
+   "minutes_played": 388.8
+  },
+  {
+   "weekday_number": 6,
+   "hour": 14,
+   "plays": 86,
+   "minutes_played": 177.2
+  },
+  {
+   "weekday_number": 6,
+   "hour": 15,
+   "plays": 84,
+   "minutes_played": 145.8
+  },
+  {
+   "weekday_number": 6,
+   "hour": 16,
+   "plays": 109,
+   "minutes_played": 189.4
+  },
+  {
+   "weekday_number": 6,
+   "hour": 17,
+   "plays": 169,
+   "minutes_played": 369.9
+  },
+  {
+   "weekday_number": 6,
+   "hour": 18,
+   "plays": 196,
+   "minutes_played": 377.5
+  },
+  {
+   "weekday_number": 6,
+   "hour": 19,
+   "plays": 205,
+   "minutes_played": 336.2
+  },
+  {
+   "weekday_number": 6,
+   "hour": 20,
+   "plays": 354,
+   "minutes_played": 598.0
+  },
+  {
+   "weekday_number": 6,
+   "hour": 21,
+   "plays": 386,
+   "minutes_played": 685.7
+  },
+  {
+   "weekday_number": 6,
+   "hour": 22,
+   "plays": 212,
+   "minutes_played": 568.8
+  },
+  {
+   "weekday_number": 6,
+   "hour": 23,
+   "plays": 161,
+   "minutes_played": 432.5
+  },
+  {
+   "weekday_number": 7,
+   "hour": 0,
+   "plays": 184,
+   "minutes_played": 383.1
+  },
+  {
+   "weekday_number": 7,
+   "hour": 1,
+   "plays": 154,
+   "minutes_played": 404.2
+  },
+  {
+   "weekday_number": 7,
+   "hour": 2,
+   "plays": 149,
+   "minutes_played": 273.4
+  },
+  {
+   "weekday_number": 7,
+   "hour": 3,
+   "plays": 76,
+   "minutes_played": 174.4
+  },
+  {
+   "weekday_number": 7,
+   "hour": 4,
+   "plays": 42,
+   "minutes_played": 129.8
+  },
+  {
+   "weekday_number": 7,
+   "hour": 5,
+   "plays": 33,
+   "minutes_played": 82.5
+  },
+  {
+   "weekday_number": 7,
+   "hour": 6,
+   "plays": 107,
+   "minutes_played": 180.8
+  },
+  {
+   "weekday_number": 7,
+   "hour": 7,
+   "plays": 98,
+   "minutes_played": 220.6
+  },
+  {
+   "weekday_number": 7,
+   "hour": 8,
+   "plays": 157,
+   "minutes_played": 320.8
+  },
+  {
+   "weekday_number": 7,
+   "hour": 9,
+   "plays": 201,
+   "minutes_played": 232.7
+  },
+  {
+   "weekday_number": 7,
+   "hour": 10,
+   "plays": 92,
+   "minutes_played": 209.8
+  },
+  {
+   "weekday_number": 7,
+   "hour": 11,
+   "plays": 123,
+   "minutes_played": 232.5
+  },
+  {
+   "weekday_number": 7,
+   "hour": 12,
+   "plays": 171,
+   "minutes_played": 369.8
+  },
+  {
+   "weekday_number": 7,
+   "hour": 13,
+   "plays": 191,
+   "minutes_played": 407.7
+  },
+  {
+   "weekday_number": 7,
+   "hour": 14,
+   "plays": 167,
+   "minutes_played": 338.0
+  },
+  {
+   "weekday_number": 7,
+   "hour": 15,
+   "plays": 273,
+   "minutes_played": 621.7
+  },
+  {
+   "weekday_number": 7,
+   "hour": 16,
+   "plays": 264,
+   "minutes_played": 739.2
+  },
+  {
+   "weekday_number": 7,
+   "hour": 17,
+   "plays": 191,
+   "minutes_played": 432.8
+  },
+  {
+   "weekday_number": 7,
+   "hour": 18,
+   "plays": 237,
+   "minutes_played": 508.9
+  },
+  {
+   "weekday_number": 7,
+   "hour": 19,
+   "plays": 228,
+   "minutes_played": 416.0
+  },
+  {
+   "weekday_number": 7,
+   "hour": 20,
+   "plays": 186,
+   "minutes_played": 370.6
+  },
+  {
+   "weekday_number": 7,
+   "hour": 21,
+   "plays": 168,
+   "minutes_played": 464.3
+  },
+  {
+   "weekday_number": 7,
+   "hour": 22,
+   "plays": 242,
+   "minutes_played": 490.4
+  },
+  {
+   "weekday_number": 7,
+   "hour": 23,
+   "plays": 271,
+   "minutes_played": 617.6
+  }
+ ],
+ "skip_buckets": [
+  {
+   "bucket": "Over 90 s",
+   "plays": 12336,
+   "share": 0.517
+  },
+  {
+   "bucket": "30-90 s",
+   "plays": 1434,
+   "share": 0.06
+  },
+  {
+   "bucket": "Under 30 s",
+   "plays": 10074,
+   "share": 0.422
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2025-11-01",
+   "hours_played": 12.6,
+   "plays": 428,
+   "skip_rate": 0.369,
+   "artists": 146,
+   "top_artist": "Tory Lanez"
+  },
+  {
+   "month": "2025-12-01",
+   "hours_played": 39.9,
+   "plays": 1806,
+   "skip_rate": 0.535,
+   "artists": 379,
+   "top_artist": "Central Cee"
+  },
+  {
+   "month": "2026-01-01",
+   "hours_played": 56.2,
+   "plays": 2029,
+   "skip_rate": 0.442,
+   "artists": 460,
+   "top_artist": "Central Cee"
+  },
+  {
+   "month": "2026-02-01",
+   "hours_played": 39.5,
+   "plays": 1635,
+   "skip_rate": 0.539,
+   "artists": 414,
+   "top_artist": "Sus"
+  },
+  {
+   "month": "2026-03-01",
+   "hours_played": 56.9,
+   "plays": 1910,
+   "skip_rate": 0.388,
+   "artists": 397,
+   "top_artist": "Central Cee"
+  },
+  {
+   "month": "2026-04-01",
+   "hours_played": 67.5,
+   "plays": 2789,
+   "skip_rate": 0.513,
+   "artists": 470,
+   "top_artist": "Tory Lanez"
+  },
+  {
+   "month": "2026-05-01",
+   "hours_played": 67.4,
+   "plays": 2420,
+   "skip_rate": 0.447,
+   "artists": 436,
+   "top_artist": "Drake"
+  },
+  {
+   "month": "2026-06-01",
+   "hours_played": 62.9,
+   "plays": 2131,
+   "skip_rate": 0.459,
+   "artists": 390,
+   "top_artist": "Drake"
+  },
+  {
+   "month": "2026-07-01",
+   "hours_played": 60.5,
+   "plays": 2008,
+   "skip_rate": 0.44,
+   "artists": 353,
+   "top_artist": "Drake"
+  },
+  {
+   "month": "2026-08-01",
+   "hours_played": 83.9,
+   "plays": 2074,
+   "skip_rate": 0.265,
+   "artists": 420,
+   "top_artist": "Drake"
+  },
+  {
+   "month": "2026-09-01",
+   "hours_played": 63.7,
+   "plays": 1687,
+   "skip_rate": 0.273,
+   "artists": 393,
+   "top_artist": "Drake"
+  },
+  {
+   "month": "2026-10-01",
+   "hours_played": 64.9,
+   "plays": 1742,
+   "skip_rate": 0.299,
+   "artists": 373,
+   "top_artist": "Drake"
+  },
+  {
+   "month": "2026-11-01",
+   "hours_played": 33.5,
+   "plays": 1185,
+   "skip_rate": 0.443,
+   "artists": 331,
+   "top_artist": "Drake"
+  }
+ ],
+ "obsessions": [
+  {
+   "obsession_rank": 1,
+   "artist_name": "Marnz Malone",
+   "track_name": "Get It How You Live",
+   "peak_window_start": "2026-09-28",
+   "peak_window_end": "2026-10-19",
+   "peak_4_week_plays": 22,
+   "total_full_plays": 23,
+   "share_in_peak": 0.957
+  },
+  {
+   "obsession_rank": 2,
+   "artist_name": "Mariah the Scientist",
+   "track_name": "Is It a Crime",
+   "peak_window_start": "2025-12-15",
+   "peak_window_end": "2026-01-05",
+   "peak_4_week_plays": 20,
+   "total_full_plays": 32,
+   "share_in_peak": 0.625
+  },
+  {
+   "obsession_rank": 3,
+   "artist_name": "Sus",
+   "track_name": "Narnia",
+   "peak_window_start": "2026-02-09",
+   "peak_window_end": "2026-03-02",
+   "peak_4_week_plays": 19,
+   "total_full_plays": 31,
+   "share_in_peak": 0.613
+  },
+  {
+   "obsession_rank": 4,
+   "artist_name": "CEO Trayle",
+   "track_name": "Drake Verse",
+   "peak_window_start": "2025-12-08",
+   "peak_window_end": "2025-12-29",
+   "peak_4_week_plays": 15,
+   "total_full_plays": 25,
+   "share_in_peak": 0.6
+  }
+ ],
+ "library": {
+  "liked_songs": 741,
+  "never_played": 40,
+  "played_10_plus": 154
+ },
+ "wrapped": {
+  "wrapped_2025_hours": 521.8,
+  "last_12_months_hours": 709.3,
+  "window_start": "2025-11-24",
+  "window_end": "2026-11-25"
+ },
+ "exported_at": "2026-12-01T16:05:40.246701+00:00"
+}
