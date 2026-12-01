@@ -2,7 +2,7 @@
 
 A personal "Wrapped before Wrapped": my own Spotify listening year, modelled and tested with dbt and published as a dashboard, weeks before Spotify releases its version.
 
-It's built from Spotify's free **Download your data** export. It uses the same stack as my [Strava running stats](https://github.com/Jnyambok/My-Strava-Running-Stats) project, and one of the marts joins my listening history to my runs.
+It's built from Spotify's free **Download your data** export. It uses the same stack as my [Strava running stats](https://github.com/Jnyambok/My-Strava-Running-Stats) project, and a later phase joins my listening history to my runs.
 
 > Not affiliated with or endorsed by Spotify. "Spotify" is a trademark of Spotify AB.
 
@@ -62,7 +62,7 @@ Spotify Wrapped arrives once a year, in early December, and only shows what Spot
 - **Obsessions:** tracks that spiked hard for a few weeks and then dropped off.
 - **Monthly listening:** hours per month.
 - **Saved but never played:** liked songs with zero plays.
-- **Run soundtrack:** what plays during my Strava runs.
+- **Run soundtrack (Phase 3):** what plays during my Strava runs.
 
 ## Design
 
@@ -108,14 +108,14 @@ My-Spotify-Wrapped/
 - [ ] Publish on GitHub Pages
 - [ ] One-command `pipeline.py`
 
-### Phase 2: run soundtrack
-- [ ] Join plays to Strava runs by time window
-- [ ] Run soundtrack section on the dashboard
-
-### Phase 3: public upload tool (after Phase 1 ships)
+### Phase 2: public upload tool (after Phase 1 ships)
 - [ ] A site where anyone drops in their own export and gets their dashboard
 - [ ] Runs entirely in the browser (DuckDB-WASM), so no file ever leaves the visitor's computer
 - [ ] Its own name and branding, not Spotify's
+
+### Phase 3: run soundtrack
+- [ ] Join plays to Strava runs by time window
+- [ ] Run soundtrack section on the dashboard
 
 ### Later
 - [ ] Switch to the extended streaming history when it arrives
@@ -129,7 +129,7 @@ My-Spotify-Wrapped/
 - **Allowlist, not blocklist.** The loader opens only the files it names. Searches, messages, inferences and payments are never read, even if Spotify adds new files to the export.
 - **Reads straight from the zip.** Nothing is unzipped to disk.
 - **Raw layer is all STRING.** Every load replaces the table (`WRITE_TRUNCATE`), so it's idempotent. Typing happens in dbt, where it's tested.
-- **Same BigQuery location as the Strava data (US).** BigQuery can only join tables in the same location, and Phase 2 joins plays to runs.
+- **Same BigQuery location as the Strava data (US).** BigQuery can only join tables in the same location, and Phase 3 joins plays to runs.
 
 ### Staging
 - **One to one with the source.** 23,844 raw plays in, 23,844 out. No filters, joins or aggregation; the 571 plays with 0 ms are kept and flagged.
